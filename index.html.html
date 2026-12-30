@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌸 Góc Học Tiếng Anh 12 HK1 - Unit 4 & 5 🌸</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Quicksand & Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Quicksand', 'Nunito', 'sans-serif'],
+            display: ['Nunito', 'Quicksand', 'sans-serif'],
+          },
+          colors: {
+            blush: {
+              50: '#fff5f8',
+              100: '#ffe4ee',
+              200: '#ffc9de',
+              300: '#ff9ec4',
+              400: '#ff6ba3',
+              500: '#f24182',
+            },
+            lavender: {
+              50: '#f8f5ff',
+              100: '#efe9ff',
+              200: '#dfd3ff',
+              300: '#c6b0ff',
+              400: '#a783ff',
+              500: '#8a5cf6',
+            },
+            cream: '#fffbf5',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Quicksand', 'Nunito', sans-serif;
+      background: linear-gradient(135deg, #fff5f8 0%, #f8f5ff 45%, #fffbf5 100%);
+      min-height: 100vh;
+      color: #4a3b52;
+    }
+
+    /* Nền chấm bi dễ thương */
+    .cute-bg {
+      background-image:
+        radial-gradient(#ffc9de 1.2px, transparent 1.2px),
+        radial-gradient(#dfd3ff 1.2px, #fffbf5 1.2px);
+      background-size: 40px 40px;
+      background-position: 0 0, 20px 20px;
+      background-color: #fff5f8;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border: 2px solid #ffe4ee;
+      box-shadow: 0 10px 30px -10px rgba(242, 65, 130, 0.14), 0 4px 12px -4px rgba(167, 131, 255, 0.12);
+    }
+
+    .btn-cute {
+      transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .btn-cute:hover {
+      transform: translateY(-2px) scale(1.01);
+    }
+    .btn-cute:active {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    .option-card {
+      transition: all 0.18s ease;
+    }
+    .option-card:hover:not(.disabled) {
+      background-color: #fff5f8;
+      border-color: #ff9ec4;
+      transform: translateX(3px);
+    }
+
+    /* Thanh cuộn dễ thương */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #fff5f8;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #ffc9de;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ff9ec4;
+    }
+
+    /* Hiệu ứng nổi bồng bềnh */
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
+    }
+    .animate-float {
+      animation: floaty 3.5s ease-in-out infinite;
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.95) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .pop-in {
+      animation: popIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="cute-bg antialiased pb-16">
+
+  <!-- Decorative floating stickers -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden z-0 opacity-60 hidden sm:block">
+    <span class="absolute top-16 left-6 text-3xl animate-float" style="animation-delay:0s;">🌸</span>
+    <span class="absolute top-36 right-10 text-2xl animate-float" style="animation-delay:0.8s;">🎀</span>
+    <span class="absolute bottom-24 left-12 text-3xl animate-float" style="animation-delay:1.4s;">✨</span>
+    <span class="absolute bottom-14 right-14 text-3xl animate-float" style="animation-delay:2.1s;">💖</span>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-30 bg-white/85 backdrop-blur-md border-b-2 border-blush-100 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col md:flex-row items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blush-300 via-pink-300 to-lavender-300 flex items-center justify-center text-2xl shadow-md border-2 border-white">
+          🎀
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-extrabold bg-gradient-to-r from-blush-500 to-lavender-500 bg-clip-text text-transparent leading-tight">
+            Góc Học Tiếng Anh 12 HK1
+          </h1>
+          <p class="text-xs font-semibold text-pink-400">Unit 4: Urbanisation &bull; Unit 5: The World of Work &bull; 2026-2027 ✨</p>
+        </div>
+      </div>
+
+      <!-- 3 Main Tabs -->
+      <nav class="flex items-center gap-2 bg-blush-50 p-1.5 rounded-2xl border border-blush-100 w-full md:w-auto justify-center">
+        <button id="tab-practice" onclick="switchTab('practice')" class="tab-btn btn-cute flex-1 md:flex-none px-4 py-2 rounded-xl text-sm font-bold flex items-center justify-center gap-1.5">
+          <span>📚</span> <span>Ôn tập</span>
+        </button>
+        <button id="tab-test" onclick="switchTab('test')" class="tab-btn btn-cute flex-1 md:flex-none px-4 py-2 rounded-xl text-sm font-bold flex items-center justify-center gap-1.5">
+          <span>📝</span> <span>Bài kiểm tra</span>
+        </button>
+        <button id="tab-history" onclick="switchTab('history')" class="tab-btn btn-cute flex-1 md:flex-none px-4 py-2 rounded-xl text-sm font-bold flex items-center justify-center gap-1.5">
+          <span>🕒</span> <span>Lịch sử</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="relative z-10 max-w-5xl mx-auto px-4 mt-6">
+    <!-- ==================== TAB 1: ÔN TẬP (PRACTICE) ==================== -->
+    <section id="view-practice" class="space-y-6">
+      <!-- Intro Banner & Controls -->
+      <div class="glass-card rounded-3xl p-5 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blush-100 text-blush-500 text-xs font-bold mb-2">
+              🌸 Chế độ Ôn tập &bull; Không tính điểm
+            </div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#4a3b52]">
+              Luyện trọn bộ đề cương Unit 4 &amp; Unit 5 💕
+            </h2>
+            <p class="text-sm text-gray-500 mt-1">
+              Làm hết rồi bấm <strong>Nộp bài</strong> ở cuối để xem đáp án và giải thích chi tiết bằng tiếng Việt nha! Bấm <strong>Làm lại &amp; Đảo đề</strong> để đổi thứ tự câu hỏi và đáp án A/B/C/D ✨
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <select id="practice-unit-filter" onchange="initPractice()" class="px-3.5 py-2.5 rounded-2xl bg-lavender-50 border-2 border-lavender-200 text-sm font-bold text-lavender-500 focus:outline-none focus:border-blush-300">
+              <option value="all">🌸 Cả Unit 4 &amp; Unit 5</option>
+              <option value="4">🏙️ Chỉ Unit 4: Urbanisation</option>
+              <option value="5">💼 Chỉ Unit 5: The World of Work</option>
+            </select>
+            <button onclick="reshufflePractice()" class="btn-cute px-4 py-2.5 rounded-2xl bg-gradient-to-r from-blush-400 to-lavender-400 text-white text-sm font-bold shadow-md flex items-center gap-1.5">
+              <span>🔀</span> Làm lại &amp; Đảo đề
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4 pt-4 border-t border-blush-100">
+          <div class="bg-blush-50 rounded-2xl p-3 text-center border border-blush-100">
+            <div id="prac-stat-mcq" class="text-lg font-extrabold text-blush-500">0</div>
+            <div class="text-xs font-semibold text-gray-500">Câu trắc nghiệm</div>
+          </div>
+          <div class="bg-lavender-50 rounded-2xl p-3 text-center border border-lavender-100">
+            <div id="prac-stat-reading" class="text-lg font-extrabold text-lavender-500">0</div>
+            <div class="text-xs font-semibold text-gray-500">Đoạn Reading (đi kèm)</div>
+          </div>
+          <div class="bg-amber-50 rounded-2xl p-3 text-center border border-amber-100">
+            <div id="prac-stat-rewrite" class="text-lg font-extrabold text-amber-600">0</div>
+            <div class="text-xs font-semibold text-gray-500">Câu viết lại</div>
+          </div>
+          <div class="bg-emerald-50 rounded-2xl p-3 text-center border border-emerald-100">
+            <div id="prac-stat-done" class="text-lg font-extrabold text-emerald-600">0</div>
+            <div class="text-xs font-semibold text-gray-500">Câu đã chọn</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Practice Result Summary (shown after submit) -->
+      <div id="practice-summary" class="hidden glass-card rounded-3xl p-5 sm:p-6 border-2 border-lavender-200 pop-in"></div>
+
+      <!-- Practice Questions Container -->
+      <div id="practice-container" class="space-y-5"></div>
+
+      <!-- Practice Submit Bar -->
+      <div id="practice-submit-bar" class="glass-card rounded-3xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="text-sm font-bold text-gray-600">
+          💖 Làm xong rồi thì bấm nộp để xem đáp án &amp; giải thích nha!
+        </div>
+        <div class="flex gap-2 w-full sm:w-auto">
+          <button onclick="reshufflePractice()" class="btn-cute flex-1 sm:flex-none px-4 py-3 rounded-2xl bg-lavender-100 text-lavender-500 font-bold text-sm border border-lavender-200">
+            🔀 Làm lại &amp; Đảo đề
+          </button>
+          <button onclick="submitPractice()" class="btn-cute flex-1 sm:flex-none px-6 py-3 rounded-2xl bg-gradient-to-r from-blush-400 via-pink-400 to-lavender-400 text-white font-extrabold text-sm shadow-lg">
+            ✅ Nộp bài ôn tập
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: BÀI KIỂM TRA (TEST) ==================== -->
+    <section id="view-test" class="hidden space-y-6">
+      <!-- Setup Card -->
+      <div id="test-setup" class="glass-card rounded-3xl p-6 sm:p-8 pop-in">
+        <div class="text-center max-w-2xl mx-auto">
+          <div class="w-16 h-16 mx-auto rounded-3xl bg-gradient-to-br from-blush-200 to-lavender-200 flex items-center justify-center text-3xl shadow-inner mb-3">
+            📝
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#4a3b52]">
+            Tạo Bài Kiểm Tra Xinh Xắn 🎀
+          </h2>
+          <p class="text-sm text-gray-500 mt-1.5">
+            Tùy chọn số câu trắc nghiệm và viết lại câu theo ý thích của bạn. Bài kiểm tra được chấm theo <strong>thang điểm 10</strong>, không giới hạn số lần làm nha!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-7">
+          <!-- Unit Select -->
+          <div class="bg-blush-50/70 rounded-2xl p-4 border-2 border-blush-100">
+            <label class="block text-sm font-extrabold text-blush-500 mb-2">📚 Chọn Unit muốn kiểm tra</label>
+            <select id="test-unit" class="w-full px-3.5 py-2.5 rounded-xl bg-white border-2 border-blush-200 text-sm font-bold focus:outline-none focus:border-blush-400">
+              <option value="all">Cả Unit 4 &amp; Unit 5</option>
+              <option value="4">Unit 4: Urbanisation</option>
+              <option value="5">Unit 5: The World of Work</option>
+            </select>
+            <p class="text-xs text-gray-500 mt-2">Đề sẽ tự động trộn câu hỏi và đáp án ngẫu nhiên.</p>
+          </div>
+
+          <!-- MCQ Count -->
+          <div class="bg-lavender-50/70 rounded-2xl p-4 border-2 border-lavender-100">
+            <label class="block text-sm font-extrabold text-lavender-500 mb-2">
+              ✨ Số câu trắc nghiệm: <span id="test-mcq-val" class="text-blush-500">15</span> câu
+            </label>
+            <input id="test-mcq-count" type="range" min="0" max="60" value="15" oninput="document.getElementById('test-mcq-val').textContent=this.value" class="w-full accent-pink-400" />
+            <div class="flex justify-between text-[11px] font-bold text-gray-400 mt-1">
+              <span>0</span><span>15</span><span>30</span><span>45</span><span>60</span>
+            </div>
+            <label class="flex items-center gap-2 mt-2 text-xs font-bold text-gray-600 cursor-pointer">
+              <input id="test-include-reading" type="checkbox" checked class="rounded accent-pink-400 w-4 h-4" />
+              Bao gồm câu Reading (có kèm đoạn văn)
+            </label>
+          </div>
+
+          <!-- Rewrite Count -->
+          <div class="bg-amber-50/70 rounded-2xl p-4 border-2 border-amber-100">
+            <label class="block text-sm font-extrabold text-amber-600 mb-2">
+              ✍️ Số câu viết lại: <span id="test-rewrite-val" class="text-blush-500">3</span> câu
+            </label>
+            <input id="test-rewrite-count" type="range" min="0" max="15" value="3" oninput="document.getElementById('test-rewrite-val').textContent=this.value" class="w-full accent-amber-400" />
+            <div class="flex justify-between text-[11px] font-bold text-gray-400 mt-1">
+              <span>0</span><span>5</span><span>10</span><span>15</span>
+            </div>
+            <p class="text-xs text-gray-500 mt-2">Hỗ trợ nhập trực tiếp hoặc chụp/tải ảnh bài làm 📸</p>
+          </div>
+        </div>
+
+        <div class="mt-7 text-center">
+          <button onclick="startTest()" class="btn-cute px-8 py-3.5 rounded-2xl bg-gradient-to-r from-blush-400 via-pink-400 to-lavender-400 text-white font-extrabold text-base shadow-lg shadow-pink-200 inline-flex items-center gap-2">
+            <span>🚀</span> Bắt đầu làm bài kiểm tra ✨
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Test View -->
+      <div id="test-active" class="hidden space-y-5">
+        <!-- Sticky Test Header -->
+        <div class="glass-card rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-blush-100 text-blush-500 text-xs font-extrabold" id="test-badge-unit">Unit 4 &amp; 5</span>
+            <span class="px-3 py-1 rounded-full bg-lavender-100 text-lavender-500 text-xs font-extrabold" id="test-badge-info">15 trắc nghiệm • 3 viết lại</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-sm font-extrabold text-pink-500 bg-blush-50 px-3 py-1 rounded-xl border border-blush-100">
+              ⏱️ <span id="test-timer">00:00</span>
+            </span>
+            <button onclick="resetTestToSetup()" class="btn-cute text-xs font-bold px-3 py-1.5 rounded-xl bg-gray-100 text-gray-600 hover:bg-gray-200">
+              ↩️ Đổi cấu hình
+            </button>
+          </div>
+        </div>
+
+        <!-- Test Result Banner -->
+        <div id="test-result" class="hidden glass-card rounded-3xl p-6 pop-in"></div>
+
+        <!-- Test Questions Container -->
+        <div id="test-questions-container" class="space-y-5"></div>
+
+        <!-- Test Submit Bar -->
+        <div id="test-submit-bar" class="glass-card rounded-3xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="text-sm font-bold text-gray-600">
+            🌸 Kiểm tra kỹ trước khi nộp bài để đạt điểm 10 tròn trĩnh nhé!
+          </div>
+          <button onclick="submitTest()" class="btn-cute w-full sm:w-auto px-7 py-3 rounded-2xl bg-gradient-to-r from-blush-400 to-lavender-400 text-white font-extrabold text-sm shadow-lg">
+            🎉 Nộp bài &amp; Chấm điểm
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: LỊCH SỬ (HISTORY) ==================== -->
+    <section id="view-history" class="hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#4a3b52]">
+              🕒 Lịch sử làm bài của bạn
+            </h2>
+            <p class="text-sm text-gray-500">Lưu tự động trên trình duyệt. Bấm vào từng lần làm để xem lại những câu sai &amp; giải thích nha 💕</p>
+          </div>
+          <button onclick="clearHistory()" class="btn-cute px-4 py-2 rounded-xl bg-rose-50 text-rose-500 border border-rose-200 text-xs font-bold hover:bg-rose-100 self-start sm:self-auto">
+            🗑️ Xóa lịch sử
+          </button>
+        </div>
+        <div id="history-list" class="space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Cute Modal (No alert/confirm!) -->
+  <div id="cute-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/30 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl border-2 border-blush-200 shadow-2xl max-w-lg w-full max-h-[85vh] overflow-y-auto p-6 pop-in">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <h3 id="modal-title" class="text-lg font-extrabold text-blush-500">Thông báo 🌸</h3>
+        <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-blush-50 text-blush-500 font-bold hover:bg-blush-100 flex items-center justify-center">✕</button>
+      </div>
+      <div id="modal-body" class="text-sm text-gray-700 space-y-3"></div>
+      <div id="modal-footer" class="mt-5 flex justify-end gap-2">
+        <button onclick="closeModal()" class="btn-cute px-5 py-2 rounded-xl bg-gradient-to-r from-blush-400 to-lavender-400 text-white text-sm font-bold">
+          Đóng lại
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DỮ LIỆU ĐỀ CƯƠNG ĐẦY ĐỦ: UNIT 4 & UNIT 5 (TIẾNG ANH 12 HK1 2026-2027)
+    // =========================================================================
+
+    const PASSAGES = {
+      u4_r1: {
+        id: 'u4_r1',
+        unit: 4,
+        title: 'THE GROWTH OF SUBURBAN AREAS (Cloze Test)',
+        instruction: 'Mark the letter A, B, C or D to indicate the correct option that best fits each of the numbered blanks.',
+        text: `Suburbanisation is the process in which areas just outside big cities grow rapidly as more people decide to live there. This trend often begins <b>(1)_______</b> city centres become too crowded and noisy for families. As new residential zones develop, local authorities build modern shopping centres, parks, and wider roads. Public transport systems are also upgraded with more bus routes and metro lines connecting the suburbs to the city centre. Moreover, living in the suburbs offers residents a cleaner environment and larger living spaces. <b>(2)_______</b>, rapid suburban growth also brings several challenges. As demand for housing increases, the <b>(3)_______</b> of living in these areas rises quickly. Apartments and houses become more <b>(4)_______</b>, making it difficult for young couples to <b>(5)_______</b> a place of their own. In addition, daily commuting into the city often causes serious traffic jams during rush hours, and green spaces are gradually replaced by concrete buildings.`,
+        source: 'Adapted from Urban Development Reports'
+      },
+      u4_r2: {
+        id: 'u4_r2',
+        unit: 4,
+        title: 'DA NANG CITY: NOW AND THEN (Reading Comprehension)',
+        instruction: 'Read the following passage and mark the letter A, B, C or D to indicate the correct answer to each of the questions.',
+        text: `Da Nang is a coastal city in central Vietnam, situated along the Han River and the East Sea. <b>It</b> has experienced remarkable urbanisation over the past few decades. In the past, Da Nang was a quiet port town famous for its sandy beaches, small fishing villages, and slow pace of life. Most local people earned their living by fishing or doing small-scale farming. The streets were narrow with low-rise houses, and bicycles were the primary means of transport. Life back then was simple, peaceful, and closely connected to the sea.<br><br>Today, Da Nang has transformed into one of Vietnam's most dynamic and modern cities. Its skyline is now filled with high-rise buildings, luxury hotels, and modern bridges spanning the Han River. Local <b>dwellers</b> can enjoy a much higher standard of living with international hospitals, universities, and large commercial centres. Infrastructure has improved dramatically with wide avenues and an expanded international airport. Although the city still preserves its beautiful beaches and traditional fishing communities, tourism and high-tech industries have become the main drivers of its economy.`,
+        source: 'Adapted from Vietnam Urban Studies'
+      },
+      u5_r1: {
+        id: 'u5_r1',
+        unit: 5,
+        title: 'BUILDING A STRONG CV (Cloze Test)',
+        instruction: 'Mark the letter A, B, C or D to indicate the correct option that best fits each of the numbered blanks.',
+        text: `Building a strong curriculum vitae (CV) is the first crucial step toward securing your dream job. Begin by listing your contact details and clearly stating the career path you are aiming <b>(24)________</b>. Emphasise your key achievements, whether they come from full-time employment or flexible schedules like <b>(25)________</b>, and explain how these roles have strengthened your adaptability. <b>(26)________</b>, working as a retail cashier might have trained you to stay calm under pressure and manage time effectively, which are essential skills in any workplace.<br><br><b>(27)________</b>, you should carefully proofread your CV to eliminate any spelling or grammatical mistakes. Recruiters often receive hundreds of applications for a single vacancy and quickly reject careless documents. Avoid <b>(28)________</b> a blind eye to small formatting errors; instead, keep the layout clean, concise, and professional. Prove to potential employers that you are a reliable and detail-oriented candidate.`,
+        source: 'Adapted from https://www.prospects.ac.uk'
+      },
+      u5_r2: {
+        id: 'u5_r2',
+        unit: 5,
+        title: 'PROFESSIONAL WATERSLIDE TESTER (Reading Comprehension)',
+        instruction: 'Read the following passage and mark the letter A, B, C or D to indicate the correct answer to each of the questions.',
+        text: `One of the strangest jobs in the world is a "professional waterslide tester." A professional waterslide tester is someone who gets paid to ride down water slides. This job might sound like a never-ending holiday, but it carries serious responsibilities. Water parks and resort companies employ testers to inspect new slides before they open to the public. They want to check the water speed, landing safety, and overall excitement level to guarantee visitors have a safe and enjoyable experience.<br><br>In many cases, waterslide testers travel to different resorts around the globe to test various attractions. They slide down each ride multiple times and report any potential hazards or rough spots to engineers. It is crucial for <b>them</b> to remain observant and follow strict safety guidelines during every test run.<br><br>This job can seem unbelievable because going to a water park is something most people pay to do. However, it is a <b>demanding</b> profession because the data gathered from these tests helps engineers prevent accidents and design better rides for families worldwide. So, while it may appear playful, being a professional waterslide tester is actually quite important!`,
+        source: 'Adapted from https://www.theguardian.com'
+      }
+    };
+
+    const ALL_MCQS = [
+      // ==================== UNIT 4: URBANISATION ====================
+      // I. Pronunciation
+      { id:'u4_1', unit:4, section:'I. Pronunciation', q:'Mark the word whose underlined part differs in pronunciation (phần "u"):', opts:['urban','upgrade','suburb','unemployment'], ans:0, exp:'"urban" có âm /ɜː/ (nhấn âm đầu), còn "upgrade", "suburb", "unemployment" có chữ "u" phát âm là /ʌ/.' },
+      { id:'u4_2', unit:4, section:'I. Pronunciation', q:'Mark the word whose underlined part differs in pronunciation (phần "c"):', opts:['decrease','expand','concern','reliable'], ans:2, exp:'Trong "concern" có âm /s/ (ở chữ c thứ 2) và khác về cách phát âm so với các từ còn lại. (Đáp án chuẩn đề cương: C).' },
+      { id:'u4_3', unit:4, section:'I. Pronunciation', q:'Mark the word whose underlined part differs in pronunciation (phần "c"):', opts:['crowded','city','convenience','complaint'], ans:1, exp:'"city" có chữ "c" phát âm là /s/, còn "crowded", "convenience", "complaint" phát âm là /k/.' },
+      // II. Stress
+      { id:'u4_4', unit:4, section:'II. Stress', q:'Mark the word that differs in the position of primary stress:', opts:['urban','expand','traffic','housing'], ans:1, exp:'"expand" nhấn âm 2 (/ɪkˈspænd/), còn "urban", "traffic", "housing" đều là danh từ/tính từ 2 âm tiết nhấn âm 1.' },
+      { id:'u4_5', unit:4, section:'II. Stress', q:'Mark the word that differs in the position of primary stress:', opts:['resident','modernise','proportion','policy'], ans:1, exp:'Theo đáp án đề cương: B (modernise). Mẹo học: "resident", "policy" nhấn âm 1, "proportion" nhấn âm 2.' },
+      { id:'u4_6', unit:4, section:'II. Stress', q:'Mark the word that differs in the position of primary stress:', opts:['reliable','convenient','colonial','overcrowded'], ans:3, exp:'"overcrowded" nhấn âm 3 (/ˌəʊvəˈkraʊdɪd/), còn "reliable", "convenient", "colonial" đều nhấn âm 2.' },
+      // III. Vocabulary
+      { id:'u4_7', unit:4, section:'III. Vocabulary', q:"Rapid urbanisation has put a lot of pressure on the city's public ______, such as roads, bridges, and water supply.", opts:['infrastructure','entertainment','population','architecture'], ans:0, exp:'"infrastructure" nghĩa là cơ sở hạ tầng (đường xá, cầu cống, cấp nước).' },
+      { id:'u4_8', unit:4, section:'III. Vocabulary', q:'Many poor workers who move to big cities have to live in overcrowded ______ with poor living conditions.', opts:['skyscrapers','slums','suburbs','facilities'], ans:1, exp:'"slums" nghĩa là khu nhà ổ chuột, có điều kiện sống kém.' },
+      { id:'u4_9', unit:4, section:'III. Vocabulary', q:'Traffic jams usually happen during ______ when thousands of people travel to and from work.', opts:['leisure time','urban sprawl','rush hour','public transport'], ans:2, exp:'"rush hour" là giờ cao điểm (khi mọi người đi làm và tan tầm).' },
+      { id:'u4_10', unit:4, section:'III. Vocabulary', q:'The city council has decided to build more ______ buildings to provide housing for the growing population.', opts:['high-rise','low-paid','rural','colonial'], ans:0, exp:'"high-rise buildings" nghĩa là các tòa nhà cao tầng.' },
+      { id:'u4_11', unit:4, section:'III. Vocabulary', q:'More and more people are ______ from rural areas to major cities in search of better job opportunities.', opts:['decreasing','migrating','complaining','preserving'], ans:1, exp:'"migrating" (migrate from... to...) nghĩa là di cư từ nông thôn ra thành phố.' },
+      { id:'u4_12', unit:4, section:'III. Vocabulary', q:'Because housing in the city centre is too expensive, many young families choose to live in the ______.', opts:['slums','traffic','suburbs','factories'], ans:2, exp:'"suburbs" nghĩa là vùng ngoại ô, giá nhà thường rẻ hơn trung tâm thành phố.' },
+      { id:'u4_13', unit:4, section:'III. Vocabulary', q:'The local government is trying to provide more ______ housing for low-income workers.', opts:['unaffordable','affordable','crowded','polluted'], ans:1, exp:'"affordable housing" là nhà ở có giá cả phải chăng, phù hợp với người thu nhập thấp.' },
+      { id:'u4_14', unit:4, section:'III. Vocabulary', q:'Since the new metro line opened, public transport in the city has become much more ______.', opts:['reliable','rural','harmful','noisy'], ans:0, exp:'"reliable" nghĩa là đáng tin cậy (chạy đúng giờ, ổn định).' },
+      { id:'u4_15', unit:4, section:'III. Vocabulary', q:'Rapid ______ has turned many quiet farming villages into busy industrial towns over the past two decades.', opts:['deforestation','conservation','urbanisation','globalisation'], ans:2, exp:'"urbanisation" là sự đô thị hóa (biến làng quê thành khu công nghiệp/đô thị).' },
+      { id:'u4_16', unit:4, section:'III. Vocabulary', q:'Unplanned ______ occurs when a city spreads outward into the surrounding countryside without proper control.', opts:['urban sprawl','cost of living','living standard','job market'], ans:0, exp:'"urban sprawl" là sự mở rộng đô thị tự phát, không có quy hoạch.' },
+      // IV. Word Form
+      { id:'u4_17', unit:4, section:'IV. Word Form', q:'The city authorities have launched a major project to ______ the old railway station and bus network.', opts:['modern','modernise','modernity','modernly'], ans:1, exp:'Sau "to" cần một động từ nguyên mẫu → "modernise" (hiện đại hóa).' },
+      { id:'u4_18', unit:4, section:'IV. Word Form', q:'Ha Noi and Ho Chi Minh City are the two most densely ______ cities in Viet Nam.', opts:['populate','population','populated','populous'], ans:2, exp:'Cụm từ cố định: "densely populated" (đông dân cư).' },
+      { id:'u4_19', unit:4, section:'IV. Word Form', q:'Lack of job opportunities in big cities can lead to high ______ rates among young people.', opts:['employ','employer','unemployed','unemployment'], ans:3, exp:'"unemployment rates" nghĩa là tỷ lệ thất nghiệp (cần danh từ bổ nghĩa cho "rates").' },
+      { id:'u4_20', unit:4, section:'IV. Word Form', q:'During the last thirty years, Viet Nam has experienced rapid ______ with millions moving to cities.', opts:['urban','urbanise','urbanisation','urbanised'], ans:2, exp:'Sau tính từ "rapid" cần danh từ → "urbanisation" (quá trình đô thị hóa).' },
+      { id:'u4_21', unit:4, section:'IV. Word Form', q:'The ______ of living in big cities is often much higher than that in small towns or villages.', opts:['costly','cost','costing','costs'], ans:1, exp:'Cụm từ cố định: "cost of living" (chi phí sinh hoạt).' },
+      // V. Articles
+      { id:'u4_22', unit:4, section:'V. Articles', q:'Many people prefer travelling by ______ bus or metro to avoid traffic congestion in the city centre.', opts:['a','an','the','Ø'], ans:3, exp:'Trước phương tiện giao thông sau giới từ "by" (by bus, by metro) không dùng mạo từ (Ø).' },
+      { id:'u4_23', unit:4, section:'V. Articles', q:'The local government has built ______ new public park so that residents can exercise and relax.', opts:['a','an','the','Ø'], ans:0, exp:'Nhắc đến một công viên công cộng mới lần đầu tiên, bắt đầu bằng phụ âm /n/ → dùng "a".' },
+      { id:'u4_24', unit:4, section:'V. Articles', q:'______ air quality in heavily industrialised cities often gets worse during the dry season.', opts:['A','An','The','Ø'], ans:2, exp:'"air quality" được xác định cụ thể ("in heavily industrialised cities") nên dùng mạo từ "The".' },
+      { id:'u4_25', unit:4, section:'V. Articles', q:'Ho Chi Minh City has become ______ attractive destination for both domestic and foreign investors.', opts:['a','an','the','Ø'], ans:1, exp:'"attractive" bắt đầu bằng nguyên âm /ə/ nên dùng "an".' },
+      { id:'u4_26', unit:4, section:'V. Articles', q:'Thousands of workers commute from ______ suburbs to the city centre every morning.', opts:['a','an','the','Ø'], ans:2, exp:'Dùng mạo từ xác định "the" trong cụm "in/from the suburbs".' },
+      // VI. Prepositions
+      { id:'u4_27', unit:4, section:'VI. Prepositions', q:'Large cities often struggle to cope ______ the increasing demand for housing and healthcare.', opts:['for','with','on','about'], ans:1, exp:'Cấu trúc: "cope with something" (đối phó, xoay xở với điều gì).' },
+      { id:'u4_28', unit:4, section:'VI. Prepositions', q:'Many young people leave their hometowns and move ______ big cities to attend university.', opts:['to','at','from','with'], ans:0, exp:'Cấu trúc: "move to + nơi chốn" (chuyển đến đâu sinh sống).' },
+      { id:'u4_29', unit:4, section:'VI. Prepositions', q:'The proportion ______ urban residents in Viet Nam has increased steadily since 1990.', opts:['on','for','of','in'], ans:2, exp:'Cụm danh từ: "the proportion of..." (tỷ lệ của...).' },
+      { id:'u4_30', unit:4, section:'VI. Prepositions', q:'Residents often complain ______ the noise and dust caused by ongoing construction projects.', opts:['with','about','for','to'], ans:1, exp:'Cấu trúc: "complain about something" (phàn nàn về điều gì).' },
+      { id:'u4_31', unit:4, section:'VI. Prepositions', q:'Living in big cities gives young people access ______ modern healthcare and better education.', opts:['with','for','to','on'], ans:2, exp:'Cấu trúc: "have/give access to something" (tiếp cận với cái gì).' },
+      // VII. Grammar
+      { id:'u4_32', unit:4, section:'VII. Grammar', q:'The population of our city ______ rapidly over the last ten years.', opts:['grows','grew','has grown','had grown'], ans:2, exp:'Có dấu hiệu "over the last ten years" → dùng thì Hiện tại hoàn thành (has grown).' },
+      { id:'u4_33', unit:4, section:'VII. Grammar', q:'______ people move to the city, ______ crowded the streets become.', opts:['The more / the more','More / more','The most / the most','More / the more'], ans:0, exp:'So sánh kép: The more + S + V, the more + adj + S + V.' },
+      { id:'u4_34', unit:4, section:'VII. Grammar', q:'This is the first time I ______ on an elevated metro train in Ha Noi.', opts:['travel','travelled','have travelled','am travelling'], ans:2, exp:'Cấu trúc: "This is the first time + S + have/has + V3/ed".' },
+      { id:'u4_35', unit:4, section:'VII. Grammar', q:'______ the city gets, ______ it is to find an affordable apartment near the centre.', opts:['The bigger / the harder','Bigger / harder','The biggest / the hardest','The bigger / the hardest'], ans:0, exp:'So sánh kép với tính từ ngắn: The + adj-er + S + V, the + adj-er + S + V.' },
+      { id:'u4_36', unit:4, section:'VII. Grammar', q:'My family ______ in this urban area since the new industrial zone was built in 2018.', opts:['lives','lived','has lived','will live'], ans:2, exp:'Có "since + mệnh đề quá khứ đơn" → dùng thì Hiện tại hoàn thành (has lived).' },
+      { id:'u4_37', unit:4, section:'VII. Grammar', q:'Thanks to the new highway, commuting from the suburbs to the city centre has become ______.', opts:['easier and easier','more and more easy','easy and easy','easiest and easiest'], ans:0, exp:'So sánh càng ngày càng với tính từ ngắn "easy" → "easier and easier".' },
+      { id:'u4_38', unit:4, section:'VII. Grammar', q:'The local authorities ______ three new hospitals and five schools in this district so far.', opts:['build','built','have built','were building'], ans:2, exp:'Có "so far" (cho đến nay) → thì Hiện tại hoàn thành (have built).' },
+      { id:'u4_39', unit:4, section:'VII. Grammar', q:'______ we invest in public transport, ______ traffic congestion we will face.', opts:['The more / the less','The more / the fewer','More / less','The most / the least'], ans:0, exp:'"traffic congestion" là danh từ không đếm được nên dùng "the less" (không dùng the fewer).' },
+      { id:'u4_40', unit:4, section:'VII. Grammar', q:'Air pollution in the capital city is getting ______ due to the increasing number of private cars.', opts:['bad and bad','worse and worse','worst and worst','more and more bad'], ans:1, exp:'So sánh hơn bất quy tắc của "bad" là "worse" → càng ngày càng tệ: "worse and worse".' },
+      { id:'u4_41', unit:4, section:'VII. Grammar', q:'Have you ever ______ the changes in your hometown over the past twenty years?', opts:['notice','noticed','noticing','to notice'], ans:1, exp:'Câu hỏi thì Hiện tại hoàn thành: Have + S + ever + V3/ed (noticed)?' },
+      // VIII. Synonyms
+      { id:'u4_42', unit:4, section:'VIII. Synonyms', q:'CLOSEST in meaning: The city has <u>expanded</u> rapidly over the past decade, absorbing several nearby villages.', opts:['shrunk','grown','decreased','stopped'], ans:1, exp:'"expanded" = mở rộng, phát triển → đồng nghĩa với "grown".' },
+      { id:'u4_43', unit:4, section:'VIII. Synonyms', q:'CLOSEST in meaning: Many city <u>residents</u> enjoy convenient access to shopping malls, cinemas, and parks.', opts:['visitors','tourists','inhabitants','commuters'], ans:2, exp:'"residents" = cư dân → đồng nghĩa với "inhabitants".' },
+      { id:'u4_44', unit:4, section:'VIII. Synonyms', q:'CLOSEST in meaning: The government is trying to build more <u>affordable</u> houses for young workers.', opts:['reasonably priced','extremely expensive','luxurious','temporary'], ans:0, exp:'"affordable" = giá cả phải chăng → đồng nghĩa với "reasonably priced".' },
+      { id:'u4_45', unit:4, section:'VIII. Synonyms', q:'CLOSEST in meaning: Public buses in this city are very <u>reliable</u>; they almost always arrive on schedule.', opts:['punctual','dependable','crowded','outdated'], ans:1, exp:'"reliable" = đáng tin cậy → đồng nghĩa với "dependable".' },
+      { id:'u4_46', unit:4, section:'VIII. Synonyms', q:"CLOSEST in meaning: A large <u>proportion</u> of the country's population now lives in urban areas.", opts:['percentage','shortage','reduction','location'], ans:0, exp:'"proportion" = tỷ lệ → đồng nghĩa với "percentage".' },
+      // IX. Antonyms
+      { id:'u4_47', unit:4, section:'IX. Antonyms', q:'OPPOSITE in meaning: Life in <u>urban</u> areas is often much faster and noisier than life in the countryside.', opts:['modern','rural','industrial','crowded'], ans:1, exp:'"urban" (thành thị) trái nghĩa với "rural" (nông thôn).' },
+      { id:'u4_48', unit:4, section:'IX. Antonyms', q:'OPPOSITE in meaning: The number of private motorbikes in the city has <u>increased</u> sharply in recent years.', opts:['risen','expanded','decreased','developed'], ans:2, exp:'"increased" (tăng lên) trái nghĩa với "decreased" (giảm xuống).' },
+      { id:'u4_49', unit:4, section:'IX. Antonyms', q:'OPPOSITE in meaning: Despite the high cost of living, many people find city life very <u>convenient</u>.', opts:['comfortable','easy','inconvenient','modern'], ans:2, exp:'"convenient" (tiện lợi) trái nghĩa với "inconvenient" (bất tiện).' },
+      { id:'u4_50', unit:4, section:'IX. Antonyms', q:'OPPOSITE in meaning: Compared to tiny apartments in the city centre, houses in the suburbs are quite <u>spacious</u>.', opts:['large','cramped','comfortable','wide'], ans:1, exp:'"spacious" (rộng rãi) trái nghĩa với "cramped" (chật chội).' },
+      { id:'u4_51', unit:4, section:'IX. Antonyms', q:'OPPOSITE in meaning: The city council wants to <u>modernise</u> the old market instead of tearing it down.', opts:['upgrade','renew','update','keep outdated'], ans:3, exp:'"modernise" (hiện đại hóa) trái nghĩa với "keep outdated" (giữ cho lỗi thời).' },
+      // X. Speaking
+      { id:'u4_52', unit:4, section:'X. Speaking', q:'Lan: "Traffic congestion in our city is getting worse and worse during rush hour." – Minh: "______. I think more people should use public transport instead of motorbikes."', opts:["I couldn't agree more","You're welcome","Never mind","Congratulations"], ans:0, exp:'"I couldn\'t agree more" = Mình hoàn toàn đồng ý!' },
+      { id:'u4_53', unit:4, section:'X. Speaking', q:'Hoa: "Excuse me, could you tell me how to get to the nearest metro station?" – Nam: "______"', opts:['Yes, I take the metro every day.','Go straight ahead and turn left at the next traffic lights.','The metro is very fast and clean.',"I'm sorry, I don't like crowded places."], ans:1, exp:'Câu hỏi chỉ đường → trả lời bằng hướng dẫn đường đi cụ thể.' },
+      { id:'u4_54', unit:4, section:'X. Speaking', q:'Mai: "What do you think is the biggest advantage of living in a big city?" – Tuan: "______"', opts:["It's easier to find well-paid jobs and good schools.",'Air pollution is a serious problem.','I moved to Ha Noi two years ago.',"That's a great idea."], ans:0, exp:'Hỏi về lợi ích lớn nhất của sống ở thành phố lớn → trả lời về việc làm lương cao và trường học tốt.' },
+      { id:'u4_55', unit:4, section:'X. Speaking', q:'An: "I\'m really worried about the high cost of renting a flat in the city centre." – Binh: "______"', opts:["Why don't you share a flat with a friend or live in the suburbs?",'Thank you for your help.','Yes, the city centre is very busy.',"I'm glad you like your new flat."], ans:0, exp:'Đưa ra lời khuyên hợp lý khi bạn lo lắng về giá thuê nhà đắt đỏ.' },
+      // XI. Sentence Arrangement
+      { id:'u4_56', unit:4, section:'XI. Sentence Arrangement', q:'a. Yes, it has changed a lot. Many high-rise buildings and shopping malls have been built.<br>b. Have you been back to your hometown recently, Nam?<br>c. That sounds amazing! Life there must be much more convenient now.', opts:['b – a – c','a – b – c','b – c – a','c – a – b'], ans:0, exp:'Thứ tự hội thoại: Hỏi thăm quê (b) → Trả lời sự thay đổi (a) → Khen ngợi (c).' },
+      { id:'u4_57', unit:4, section:'XI. Sentence Arrangement', q:'a. Because there are more job opportunities and better healthcare services in big cities.<br>b. Why are so many people moving from the countryside to urban areas?<br>c. I see. However, rapid migration also causes serious housing shortages and traffic jams.<br>d. True, so the government needs to improve public infrastructure to cope with this trend.', opts:['b – a – c – d','a – b – c – d','b – c – a – d','b – a – d – c'], ans:0, exp:'Hỏi lý do (b) → Giải thích (a) → Nêu mặt trái (c) → Kết luận giải pháp (d).' },
+      { id:'u4_58', unit:4, section:'XI. Sentence Arrangement', q:'a. First, big cities offer a wide variety of well-paid jobs and career development opportunities.<br>b. Urbanisation brings several clear benefits to residents, especially young people.<br>c. In addition, city dwellers have easy access to modern hospitals, universities, and entertainment centres.<br>d. In short, despite some challenges, urban life provides higher living standards for many people.', opts:['b – a – c – d','a – b – c – d','b – c – a – d','d – b – a – c'], ans:0, exp:'Câu mở đoạn (b) → Ý thứ nhất First (a) → Ý bổ sung In addition (c) → Kết đoạn In short (d).' },
+      { id:'u4_59', unit:4, section:'XI. Sentence Arrangement', q:'a. Dear Sir or Madam,<br>b. I am writing to express my concern about the severe traffic congestion on Nguyen Trai Street during rush hour.<br>c. Every morning, hundreds of cars and motorbikes get stuck here for nearly an hour, causing heavy air pollution.<br>d. I hope the city council will consider widening the road and adding more public buses to solve this issue.<br>e. Yours faithfully, Nguyen Minh Anh.', opts:['a – b – c – d – e','a – c – b – d – e','b – a – c – d – e','a – b – d – c – e'], ans:0, exp:'Cấu trúc lá thư chuẩn: Chào (a) → Lý do viết (b) → Chi tiết (c) → Đề xuất (d) → Ký tên (e).' },
+      { id:'u4_60', unit:4, section:'XI. Sentence Arrangement', q:'a. However, if urbanisation happens too quickly without proper planning, it can lead to slums and pollution.<br>b. Over the past thirty years, Viet Nam has experienced rapid urban growth.<br>c. Therefore, sustainable urban planning is essential to ensure a green and liveable future for all citizens.<br>d. As a result, millions of rural residents have migrated to cities in search of a better life.', opts:['b – d – a – c','b – a – d – c','d – b – a – c','b – d – c – a'], ans:0, exp:'Bối cảnh (b) → Hệ quả As a result (d) → Tương phản However (a) → Kết luận Therefore (c).' },
+      // XII. Error Identification
+      { id:'u4_61', unit:4, section:'XII. Error Identification', q:'Find the error: The number of high-rise buildings in our city <u>increased</u> dramatically <u>since</u> the new urban plan <u>was approved</u>.', opts:['high-rise','increased','since','was approved'], ans:1, exp:'Có "since + mệnh đề quá khứ đơn" → sửa "increased" thành "has increased".' },
+      { id:'u4_62', unit:4, section:'XII. Error Identification', q:'Find the error: The <u>more</u> people move to major cities, the <u>most</u> serious the <u>shortage</u> of <u>affordable</u> housing becomes.', opts:['more','most','shortage','affordable'], ans:1, exp:'Cấu trúc so sánh kép không dùng "the most", phải sửa "most" thành "more" ("the more serious").' },
+      { id:'u4_63', unit:4, section:'XII. Error Identification', q:'Find the error: This is the <u>second</u> time my parents <u>visited</u> the new <u>urban</u> area <u>in</u> the east of the city.', opts:['second','visited','urban','in'], ans:1, exp:'Sau "This is the second time" dùng thì Hiện tại hoàn thành → sửa "visited" thành "have visited".' },
+      { id:'u4_64', unit:4, section:'XII. Error Identification', q:'Find the error: Rapid <u>urbanise</u> has <u>created</u> more jobs, <u>but</u> it has also <u>caused</u> environmental problems.', opts:['urbanise','created','but','caused'], ans:0, exp:'Sau tính từ "Rapid" cần danh từ làm chủ ngữ → sửa "urbanise" thành "urbanisation".' },
+      { id:'u4_65', unit:4, section:'XII. Error Identification', q:'Find the error: Many local <u>authorities</u> are working hard to cope <u>for</u> the <u>growing</u> demand for <u>public</u> transport.', opts:['authorities','for','growing','public'], ans:1, exp:'Cụm từ đúng là "cope with" (đối phó với), không dùng "cope for".' },
+      // Unit 4 Reading 1 (Cloze)
+      { id:'u4_r1_1', unit:4, passageId:'u4_r1', section:'Reading 1: Cloze Test', q:'Question 1 (chỗ trống 1): This trend often begins (1)_______ city centres become too crowded...', opts:['when','which','whose','whom'], ans:0, exp:'Cần liên từ chỉ thời gian: "khi" các trung tâm thành phố trở nên quá đông đúc → "when".' },
+      { id:'u4_r1_2', unit:4, passageId:'u4_r1', section:'Reading 1: Cloze Test', q:'Question 2 (chỗ trống 2): (2)_______, rapid suburban growth also brings several challenges.', opts:['Therefore','Although','However','Because'], ans:2, exp:'Hai vế mang nghĩa tương phản (lợi ích vs. thách thức) và có dấu phẩy ngay sau → "However".' },
+      { id:'u4_r1_3', unit:4, passageId:'u4_r1', section:'Reading 1: Cloze Test', q:'Question 3 (chỗ trống 3): ...the (3)_______ of living in these areas rises quickly.', opts:['concern','cost','rush','leisure'], ans:1, exp:'Cụm từ cố định: "cost of living" (chi phí sinh hoạt).' },
+      { id:'u4_r1_4', unit:4, passageId:'u4_r1', section:'Reading 1: Cloze Test', q:'Question 4 (chỗ trống 4): Apartments and houses become more (4)_______...', opts:['expensively','expense','expend','expensive'], ans:3, exp:'Sau động từ nối "become more" cần tính từ → "expensive" (đắt đỏ hơn).' },
+      { id:'u4_r1_5', unit:4, passageId:'u4_r1', section:'Reading 1: Cloze Test', q:'Question 5 (chỗ trống 5): ...making it difficult for young couples to (5)_______ a place of their own.', opts:['seek','expand','afford','decrease'], ans:2, exp:'"afford" nghĩa là có đủ khả năng tài chính để chi trả/mua.' },
+      // Unit 4 Reading 2 (Comprehension)
+      { id:'u4_r2_6', unit:4, passageId:'u4_r2', section:'Reading 2: Da Nang City', q:'Question 6: What is the best title of the passage?', opts:['Da Nang city in the past','Da Nang city at present','Da Nang as a small fishing village','Da Nang city now and then'], ans:3, exp:'Bài đọc so sánh Đà Nẵng quá khứ (đoạn 1) và hiện tại (đoạn 2) → "Da Nang city now and then".' },
+      { id:'u4_r2_7', unit:4, passageId:'u4_r2', section:'Reading 2: Da Nang City', q:'Question 7: According to the passage, what was Da Nang famous for in the past?', opts:['modern bridges','sandy beaches','high-rise buildings','commercial centres'], ans:1, exp:'Đoạn 1: "...famous for its sandy beaches, small fishing villages, and slow pace of life."' },
+      { id:'u4_r2_8', unit:4, passageId:'u4_r2', section:'Reading 2: Da Nang City', q:'Question 8: The word "It" in the 1st paragraph refers to _________.', opts:['Da Nang','central Vietnam','the Han River','the East Sea'], ans:0, exp:'"It" thay thế cho danh từ chính "Da Nang" ở câu ngay trước đó.' },
+      { id:'u4_r2_9', unit:4, passageId:'u4_r2', section:'Reading 2: Da Nang City', q:'Question 9: The word "dwellers" in the 2nd paragraph is closest in meaning to ________.', opts:['tourists','residents','visitors','builders'], ans:1, exp:'"dwellers" (người dân sống tại nơi đó) đồng nghĩa với "residents".' },
+      { id:'u4_r2_10', unit:4, passageId:'u4_r2', section:'Reading 2: Da Nang City', q:'Question 10: According to the passage, which of these statements is NOT true?', opts:['Bicycles used to be the main form of transport in Da Nang.','Da Nang now has wider roads and an upgraded airport.','All traditional fishing communities in Da Nang have disappeared.','Tourism plays a major role in Da Nang\'s economy today.'], ans:2, exp:'Đoạn 2 khẳng định thành phố vẫn bảo tồn các làng chài truyền thống ("still preserves... traditional fishing communities"), nên ý C nói đã biến mất hết là SAI.' },
+
+      // ==================== UNIT 5: THE WORLD OF WORK ====================
+      // I. Pronunciation
+      { id:'u5_1', unit:5, section:'I. Pronunciation', q:'Mark the word whose underlined part differs in pronunciation (phần "o"):', opts:['bonus','bottle','borrow','bossy'], ans:0, exp:'"bonus" phát âm là /əʊ/, còn "bottle", "borrow", "bossy" phát âm là /ɒ/.' },
+      { id:'u5_2', unit:5, section:'I. Pronunciation', q:'Mark the word whose underlined part differs in pronunciation (phần "s"):', opts:['casual','resident','leisure','vision'], ans:1, exp:'"resident" phát âm là /z/, còn "casual", "leisure", "vision" đều có âm /ʒ/.' },
+      { id:'u5_3', unit:5, section:'I. Pronunciation', q:'Mark the word whose underlined part differs in pronunciation (phần "c"):', opts:['vacancy','confirm','cycle','customer'], ans:2, exp:'"cycle" có chữ "c" đầu phát âm là /s/, còn "vacancy", "confirm", "customer" phát âm là /k/.' },
+      // II. Stress
+      { id:'u5_4', unit:5, section:'II. Stress', q:'Mark the word that differs in the position of primary stress:', opts:['performance','accountant','relevant','rewarding'], ans:2, exp:'"relevant" nhấn âm 1 (/ˈreləvənt/), còn "performance", "accountant", "rewarding" nhấn âm 2.' },
+      { id:'u5_5', unit:5, section:'II. Stress', q:'Mark the word that differs in the position of primary stress:', opts:['client','footstep','server','employ'], ans:3, exp:'"employ" là động từ nhấn âm 2 (/ɪmˈplɔɪ/), còn "client", "footstep", "server" nhấn âm 1.' },
+      { id:'u5_6', unit:5, section:'II. Stress', q:'Mark the word that differs in the position of primary stress:', opts:['regular','permanent','interfere','flexible'], ans:2, exp:'"interfere" nhấn âm 3 (/ˌɪntəˈfɪə/), còn "regular", "permanent", "flexible" nhấn âm 1.' },
+      // III. Vocabulary
+      { id:'u5_7', unit:5, section:'III. Vocabulary', q:'He is on the night ______ at the hospital, which means he starts work at 10 p.m. and finishes at 6 a.m.', opts:['shift','break','bonus','target'], ans:0, exp:'"night shift" = ca làm việc ban đêm.' },
+      { id:'u5_8', unit:5, section:'III. Vocabulary', q:'In most companies, there are strict safety ______ that all employees must follow.', opts:['donations','regulations','recipients','commuters'], ans:1, exp:'"safety regulations" = các quy định an toàn lao động.' },
+      { id:'u5_9', unit:5, section:'III. Vocabulary', q:'The company always prioritizes the needs of its ______ to build long-term business relationships.', opts:['clients','babysitters','servers','factories'], ans:0, exp:'"clients" = khách hàng.' },
+      { id:'u5_10', unit:5, section:'III. Vocabulary', q:'Employees are motivated to work harder when they know they can earn a year-end ______ for good performance.', opts:['bill','penalty','bonus','wage'], ans:2, exp:'"year-end bonus" = tiền thưởng cuối năm.' },
+      { id:'u5_11', unit:5, section:'III. Vocabulary', q:'The hotel currently has a job ______ for a part-time receptionist who can speak English fluently.', opts:['vacation','vacancy','charity','order'], ans:1, exp:'"job vacancy" = vị trí công việc đang tuyển dụng (còn trống).' },
+      { id:'u5_12', unit:5, section:'III. Vocabulary', q:'Although his job as a social worker is challenging, it is extremely ______ because he helps many people.', opts:['repetitive','unpaid','rewarding','casual'], ans:2, exp:'"rewarding" = xứng đáng, mang lại nhiều niềm vui và ý nghĩa.' },
+      { id:'u5_13', unit:5, section:'III. Vocabulary', q:'He found the assembly line work boring because it involved doing ______ tasks every single day.', opts:['repetitive','flexible','reliable','relevant'], ans:0, exp:'"repetitive tasks" = các công việc lặp đi lặp lại nhàm chán.' },
+      { id:'u5_14', unit:5, section:'III. Vocabulary', q:'As a team leader, it is your responsibility to ______ the work of new trainees and check attendance.', opts:['interfere','supervise','review','require'], ans:1, exp:'"supervise" = giám sát, quản lý.' },
+      { id:'u5_15', unit:5, section:'III. Vocabulary', q:'During the busy lunch hour, she had to ______ on at least ten tables in the restaurant.', opts:['serve','look','wait','take'], ans:2, exp:'Cụm động từ: "wait on tables" = phục vụ bàn ở nhà hàng.' },
+      { id:'u5_16', unit:5, section:'III. Vocabulary', q:'Subway trains are often ______ during rush hours because thousands of ______ travel to work at the same time.', opts:['flexible / clients','overcrowded / commuters','relevant / employers','casual / recipients'], ans:1, exp:'"overcrowded" (quá đông đúc) và "commuters" (người đi làm/đi học hằng ngày bằng phương tiện công cộng).' },
+      // IV. Word Form
+      { id:'u5_17', unit:5, section:'IV. Word Form', q:'The company received more than 200 ______ for the new marketing assistant position.', opts:['apply','applicants','applications','applicable'], ans:1, exp:'Sau "200" cần danh từ số nhiều chỉ người/ứng viên → "applicants".' },
+      { id:'u5_18', unit:5, section:'IV. Word Form', q:'The factory plans to ______ 50 new workers next month to meet the year-end production target.', opts:['employ','employee','employer','employment'], ans:0, exp:'Sau "plans to" cần động từ nguyên mẫu → "employ" (tuyển dụng).' },
+      { id:'u5_19', unit:5, section:'IV. Word Form', q:'The job advertisement stated that specific ______ are needed, including a university degree in accounting.', opts:['qualify','qualified','qualifications','qualifying'], ans:2, exp:'Cần danh từ số nhiều (đi với "are needed"): "qualifications" (bằng cấp, chuyên môn).' },
+      { id:'u5_20', unit:5, section:'IV. Word Form', q:'Doing the same simple task every day can become ______ and make workers lose motivation.', opts:['repeat','repetition','repeatedly','repetitive'], ans:3, exp:'Sau "become" cần tính từ → "repetitive" (lặp đi lặp lại).' },
+      { id:'u5_21', unit:5, section:'IV. Word Form', q:'You can count on Minh to finish the project on time because he is a very ______ staff member.', opts:['rely','reliable','reliably','reliability'], ans:1, exp:'Trước cụm danh từ "staff member" cần tính từ → "reliable" (đáng tin cậy).' },
+      // V. Articles
+      { id:'u5_22', unit:5, section:'V. Articles', q:'My manager is going to go on ______ business trip to Ha Noi next week to meet important clients.', opts:['a','an','the','Ø'], ans:0, exp:'Cụm từ cố định: "go on a business trip" (đi công tác).' },
+      { id:'u5_23', unit:5, section:'V. Articles', q:'Most office workers have ______ nine-to-five job, meaning they work from 9 a.m. to 5 p.m. every weekday.', opts:['a','an','the','Ø'], ans:0, exp:'"nine-to-five job" bắt đầu bằng phụ âm /n/ → dùng "a".' },
+      { id:'u5_24', unit:5, section:'V. Articles', q:'She admired her father very much and decided to follow in ______ footsteps by becoming a primary school teacher.', opts:['a','an','the','Ø'], ans:2, exp:'Cụm từ cố định: "follow in the footsteps" (nối nghiệp).' },
+      { id:'u5_25', unit:5, section:'V. Articles', q:'New staff members will receive ______ on-the-job training during their first month at the factory.', opts:['a','an','the','Ø'], ans:3, exp:'"training" là danh từ không đếm được nói chung → không dùng mạo từ (Ø).' },
+      { id:'u5_26', unit:5, section:'V. Articles', q:'Mai is working as ______ accountant for a foreign company in Ho Chi Minh City.', opts:['a','an','the','Ø'], ans:1, exp:'"accountant" bắt đầu bằng nguyên âm /ə/ → dùng "an".' },
+      // VI. Prepositions
+      { id:'u5_27', unit:5, section:'VI. Prepositions', q:'He wants to apply ______ a part-time job at a technology company after he graduates.', opts:['to','for','with','at'], ans:1, exp:'"apply for + công việc/vị trí" (ứng tuyển vào vị trí gì).' },
+      { id:'u5_28', unit:5, section:'VI. Prepositions', q:'Using your smartphone too often during working hours can interfere ______ your productivity.', opts:['on','at','with','for'], ans:2, exp:'"interfere with something" = cản trở, ảnh hưởng xấu đến.' },
+      { id:'u5_29', unit:5, section:'VI. Prepositions', q:'Nurses and doctors often have to work ______ shifts to provide continuous care for patients.', opts:['in','on','at','by'], ans:0, exp:'"work in shifts" = làm việc theo ca.' },
+      { id:'u5_30', unit:5, section:'VI. Prepositions', q:'Are you willing ______ travel frequently and work overtime if the project requires it?', opts:['for','with','to','in'], ans:2, exp:'"be willing to + V" = sẵn lòng làm gì.' },
+      { id:'u5_31', unit:5, section:'VI. Prepositions', q:'Her sister has worked ______ a shop assistant in a clothing store since last summer.', opts:['like','as','for','with'], ans:1, exp:'"work as + nghề nghiệp" = làm nghề gì.' },
+      // VII. Grammar
+      { id:'u5_32', unit:5, section:'VII. Grammar', q:'She enjoys her job as a shop assistant, ______ the hourly wage is not very high.', opts:['so','but','and','or'], ans:1, exp:'Hai mệnh đề tương phản (thích công việc >< lương thấp) → dùng "but".' },
+      { id:'u5_33', unit:5, section:'VII. Grammar', q:'He wanted to gain more practical experience in accounting, ______ he applied for an internship.', opts:['so','yet','nor','or'], ans:0, exp:'Quan hệ nguyên nhân – kết quả → dùng "so" (vì vậy).' },
+      { id:'u5_34', unit:5, section:'VII. Grammar', q:'The job offers a competitive salary; ______, it includes comprehensive health insurance benefits.', opts:['however','therefore','moreover','otherwise'], ans:2, exp:'Bổ sung thêm ý tích cực → "moreover" (hơn nữa).' },
+      { id:'u5_35', unit:5, section:'VII. Grammar', q:'A full-time job provides long-term stability; ______, a part-time job offers more flexible hours.', opts:['as a result','on the other hand','in addition','therefore'], ans:1, exp:'Đối chiếu 2 mặt khác nhau → "on the other hand" (mặt khác).' },
+      { id:'u5_36', unit:5, section:'VII. Grammar', q:'______ she had little work experience, she was offered the position because of her enthusiasm.', opts:['Because','Although','Since','Unless'], ans:1, exp:'Chỉ sự nhượng bộ (ít kinh nghiệm >< vẫn được nhận) → "Although" (Mặc dù).' },
+      { id:'u5_37', unit:5, section:'VII. Grammar', q:'She attended the evening training session ______ she could improve her computer skills.', opts:['unless','although','so that','while'], ans:2, exp:'Chỉ mục đích (để mà cô ấy có thể cải thiện kỹ năng) → "so that + S + V".' },
+      { id:'u5_38', unit:5, section:'VII. Grammar', q:"You won't be invited for the second interview ______ you meet all the required qualifications.", opts:['if','unless','because','when'], ans:1, exp:'"unless" = trừ khi (nếu không).' },
+      { id:'u5_39', unit:5, section:'VII. Grammar', q:'She is ______ a talented graphic designer ______ a skilled product reviewer.', opts:['either / or','neither / nor','not only / but also','whether / or'], ans:2, exp:'"not only... but also..." = không những... mà còn...' },
+      { id:'u5_40', unit:5, section:'VII. Grammar', q:'You can choose ______ to attend the job interview in person ______ join it online via Zoom.', opts:['either / or','neither / nor','both / or','not only / but'], ans:0, exp:'"either... or..." = hoặc... hoặc...' },
+      { id:'u5_41', unit:5, section:'VII. Grammar', q:'He missed the morning train; ______, he arrived late for his job interview.', opts:['however','therefore','nevertheless','in addition'], ans:1, exp:'Kết quả của việc lỡ tàu là đến muộn → "therefore" (do đó, vì vậy).' },
+      // VIII. Synonyms
+      { id:'u5_42', unit:5, section:'VIII. Synonyms', q:'CLOSEST in meaning: She included all the <u>relevant</u> work experience in her CV to increase her chances of getting hired.', opts:['unrelated','suitable','repetitive','casual'], ans:1, exp:'"relevant" (liên quan, phù hợp) đồng nghĩa với "suitable".' },
+      { id:'u5_43', unit:5, section:'VIII. Synonyms', q:'CLOSEST in meaning: A job with a <u>flexible</u> schedule allows university students to adjust their working hours easily.', opts:['adaptable','fixed','stressful','permanent'], ans:0, exp:'"flexible" (linh hoạt) đồng nghĩa với "adaptable".' },
+      { id:'u5_44', unit:5, section:'VIII. Synonyms', q:'CLOSEST in meaning: She took on some <u>casual</u> work at a local café during the summer holiday to earn extra pocket money.', opts:['full-time','temporary','lifelong','formal'], ans:1, exp:'"casual work" (việc làm thời vụ) đồng nghĩa với "temporary".' },
+      { id:'u5_45', unit:5, section:'VIII. Synonyms', q:'CLOSEST in meaning: Every <u>applicant</u> for the teaching assistant role must submit an application letter before Monday.', opts:['employer','candidate','interviewer','commuter'], ans:1, exp:'"applicant" (người nộp đơn ứng tuyển) đồng nghĩa với "candidate" (ứng viên).' },
+      { id:'u5_46', unit:5, section:'VIII. Synonyms', q:'CLOSEST in meaning: Factory workers are usually paid a weekly <u>wage</u> based on the number of hours they work.', opts:['pay','fine','fee','bill'], ans:0, exp:'"wage" (tiền công/lương) đồng nghĩa với "pay".' },
+      // IX. Antonyms
+      { id:'u5_47', unit:5, section:'IX. Antonyms', q:'OPPOSITE in meaning: Starting a new business is often <u>challenging</u>, but it can be very rewarding in the long run.', opts:['difficult','demanding','easy','stressful'], ans:2, exp:'"challenging" (đầy thử thách) trái nghĩa với "easy" (dễ dàng).' },
+      { id:'u5_48', unit:5, section:'IX. Antonyms', q:'OPPOSITE in meaning: Although the job at the law firm is demanding, it is very <u>well-paid</u>.', opts:['high-earning','poorly paid','profitable','rewarding'], ans:1, exp:'"well-paid" (lương cao) trái nghĩa với "poorly paid" (lương thấp).' },
+      { id:'u5_49', unit:5, section:'IX. Antonyms', q:'OPPOSITE in meaning: The part-time server position is currently <u>available</u> to students who can work on weekends.', opts:['free','open','occupied','ready'], ans:2, exp:'"available" (còn trống) trái nghĩa với "occupied" (đã có người làm).' },
+      { id:'u5_50', unit:5, section:'IX. Antonyms', q:'OPPOSITE in meaning: Employers always look for <u>reliable</u> workers who never miss deadlines.', opts:['dependable','irresponsible','punctual','honest'], ans:1, exp:'"reliable" (đáng tin cậy) trái nghĩa với "irresponsible" (vô trách nhiệm).' },
+      { id:'u5_51', unit:5, section:'IX. Antonyms', q:'OPPOSITE in meaning: Buses and trains are always <u>overcrowded</u> between 7 a.m. and 8 a.m. when commuters go to work.', opts:['packed','full','empty','noisy'], ans:2, exp:'"overcrowded" (quá đông đúc) trái nghĩa với "empty" (trống rỗng).' },
+      // X. Speaking
+      { id:'u5_52', unit:5, section:'X. Speaking', q:'Interviewer: "What are your greatest strengths for this shop assistant position?" – Candidate: "______"', opts:["I'm friendly, patient, and good at communicating with customers.",'The shop is very close to my house.',"I don't like working on weekends.",'Thank you for offering me the job.'], ans:0, exp:'Hỏi về điểm mạnh của ứng viên → nêu các tính cách phù hợp với vị trí bán hàng.' },
+      { id:'u5_53', unit:5, section:'X. Speaking', q:'Lan: "I\'ve just been hired as an event volunteer for the upcoming international book fair!" – Minh: "______"', opts:["That's a pity.","Congratulations! You'll gain lots of great experience.",'Never mind.',"I'm afraid I can't."], ans:1, exp:'Bạn báo tin vui được nhận việc → chúc mừng (Congratulations!).' },
+      { id:'u5_54', unit:5, section:'X. Speaking', q:'Nam: "Do you think doing unpaid charity work is useful for high school students?" – Hoa: "______. It helps us develop teamwork skills and makes our CVs look much better."', opts:['I totally agree with you',"I don't think that's a good idea","You're welcome",'Not at all'], ans:0, exp:'Vế sau đồng tình và nêu lợi ích → "I totally agree with you".' },
+      { id:'u5_55', unit:5, section:'X. Speaking', q:'Manager: "Thank you for working overtime to help us meet the production target today." – Employee: "______"', opts:["Don't mention it. I'm glad I could help the team.","Yes, I'd love to.",'Congratulations!',"It's very repetitive."], ans:0, exp:'Đáp lại lời cảm ơn một cách lịch sự → "Don\'t mention it." (Không có gì đâu ạ).' },
+      // XI. Sentence Arrangement
+      { id:'u5_56', unit:5, section:'XI. Sentence Arrangement', q:'a. Have you decided what career you want to pursue after graduation, Tuan?<br>b. That\'s a great choice! You\'re really good with numbers and very careful.<br>c. Yes, I\'m going to follow in my mother\'s footsteps and become an accountant.', opts:['a – c – b','c – a – b','a – b – c','b – c – a'], ans:0, exp:'Hỏi định hướng nghề nghiệp (a) → Trả lời muốn làm kế toán (c) → Khen phù hợp (b).' },
+      { id:'u5_57', unit:5, section:'XI. Sentence Arrangement', q:'a. I\'m preparing my application letter for a part-time teaching assistant job.<br>b. Really? What qualifications does the English center require?<br>c. What are you doing on your laptop, Linh?<br>d. Good luck! Your IELTS score will definitely give you an advantage.<br>e. They require good English skills and a willingness to work on weekend mornings.', opts:['c – a – b – e – d','c – b – a – e – d','a – c – b – d – e','c – a – e – b – d'], ans:0, exp:'Hỏi đang làm gì (c) → Đang viết đơn xin việc (a) → Hỏi yêu cầu (b) → Trả lời yêu cầu (e) → Chúc may mắn (d).' },
+      { id:'u5_58', unit:5, section:'XI. Sentence Arrangement', q:'a. First, working part-time allows students to earn extra money to cover their daily expenses.<br>b. Taking a part-time job brings several practical benefits to high school and university students.<br>c. In addition, it helps them develop essential soft skills such as time management and teamwork.<br>d. Therefore, if students can balance work and study, a part-time job is truly a rewarding experience.<br>e. Finally, having real-world work experience makes young applicants more attractive to future employers.', opts:['b – a – c – e – d','a – b – c – e – d','b – c – a – d – e','b – a – e – c – d'], ans:0, exp:'Mở đoạn (b) → First (a) → In addition (c) → Finally (e) → Kết luận Therefore (d).' },
+      { id:'u5_59', unit:5, section:'XI. Sentence Arrangement', q:'a. Dear Sir or Madam,<br>b. I am writing to apply for the position of part-time server at your restaurant, as advertised on your website.<br>c. I am currently a Grade 12 student and am available to work evening shifts from 6 p.m. to 10 p.m.<br>d. Last summer, I worked as a casual shop assistant, which helped me develop strong customer service skills.<br>e. I look forward to hearing from you soon. Yours faithfully, Tran Minh Khoa.', opts:['a – b – c – d – e','a – c – b – d – e','b – a – c – d – e','a – b – d – c – e'], ans:0, exp:'Bố cục thư xin việc chuẩn mực: a – b – c – d – e.' },
+      { id:'u5_60', unit:5, section:'XI. Sentence Arrangement', q:'a. However, working from home also requires strong self-discipline so that employees do not get distracted.<br>b. In recent years, flexible working hours and remote work have become increasingly popular.<br>c. As a result, many companies now offer hybrid work options to attract talented candidates.<br>d. One major advantage of this trend is that workers save time commuting and achieve a better work-life balance.', opts:['b – d – a – c','b – a – d – c','d – b – a – c','b – d – c – a'], ans:0, exp:'Giới thiệu xu hướng (b) → Lợi ích (d) → Hạn chế However (a) → Kết quả As a result (c).' },
+      // XII. Error Identification
+      { id:'u5_61', unit:5, section:'XII. Error Identification', q:'Find the error: <u>Despite</u> working <u>night shifts</u> <u>can be</u> exhausting, many factory workers choose this schedule to earn <u>higher wages</u>.', opts:['Despite','night shifts','can be','higher wages'], ans:0, exp:'Sau "Despite" chỉ dùng cụm danh từ/V-ing, ở đây là mệnh đề hoàn chỉnh ("working night shifts can be exhausting") → sửa "Despite" thành "Although".' },
+      { id:'u5_62', unit:5, section:'XII. Error Identification', q:'Find the error: Minh wanted to gain <u>practical</u> work experience before graduation, <u>but</u> he applied <u>for</u> a summer internship at a local <u>accounting</u> firm.', opts:['practical','but','for','accounting'], ans:1, exp:'Hai vế mang nghĩa nguyên nhân – kết quả (không phải tương phản) → sửa "but" thành "so".' },
+      { id:'u5_63', unit:5, section:'XII. Error Identification', q:'Find the error: Hundreds of recent graduates <u>are</u> planning to apply <u>with</u> the position of marketing assistant <u>advertised</u> on the company’s <u>website</u>.', opts:['are','with','advertised','website'], ans:1, exp:'Ứng tuyển vào vị trí nào dùng "apply for", không dùng "apply with".' },
+      { id:'u5_64', unit:5, section:'XII. Error Identification', q:'Find the error: Lan is taking an <u>intensive</u> English communication course <u>in order to</u> she can confidently <u>attend</u> interviews with <u>multinational</u> corporations.', opts:['intensive','in order to','attend','multinational'], ans:1, exp:'Sau "in order to" là V nguyên mẫu, nhưng ở đây có mệnh đề "she can..." → sửa thành "so that".' },
+      { id:'u5_65', unit:5, section:'XII. Error Identification', q:'Find the error: Working as a paramedic in a busy city hospital is <u>undoubtedly</u> a <u>challenged</u> career that <u>requires</u> quick decision-making <u>under</u> pressure.', opts:['undoubtedly','challenged','requires','under'], ans:1, exp:'Mô tả tính chất công việc đầy thử thách phải dùng tính từ đuôi -ing → sửa "challenged" thành "challenging".' },
+      // Unit 5 Reading 1 (Cloze)
+      { id:'u5_r1_24', unit:5, passageId:'u5_r1', section:'Reading 1: Building a strong CV', q:'Question 24 (chỗ trống 24): ...the career path you are aiming (24)________.', opts:['in','for','at','on'], ans:1, exp:'Cụm động từ: "aim for something" (hướng tới mục tiêu/con đường sự nghiệp nào).' },
+      { id:'u5_r1_25', unit:5, passageId:'u5_r1', section:'Reading 1: Building a strong CV', q:'Question 25 (chỗ trống 25): ...from full-time employment or flexible schedules like (25)________...', opts:['being out of work','doing shift work','retiring early','getting promoted'], ans:1, exp:'"doing shift work" (làm việc theo ca) là một dạng lịch trình làm việc linh hoạt.' },
+      { id:'u5_r1_26', unit:5, passageId:'u5_r1', section:'Reading 1: Building a strong CV', q:'Question 26 (chỗ trống 26): (26)________, working as a retail cashier might have trained you...', opts:['For example','In addition','On the contrary','Regardless of'], ans:0, exp:'Đưa ra ví dụ cụ thể (như làm thu ngân bán lẻ) → "For example".' },
+      { id:'u5_r1_27', unit:5, passageId:'u5_r1', section:'Reading 1: Building a strong CV', q:'Question 27 (chỗ trống 27): (27)________, you should carefully proofread your CV...', opts:['Nevertheless','Consequently','Theoretically','Furthermore'], ans:3, exp:'Bổ sung thêm một lời khuyên quan trọng cho việc viết CV → "Furthermore" (Hơn nữa).' },
+      { id:'u5_r1_28', unit:5, passageId:'u5_r1', section:'Reading 1: Building a strong CV', q:'Question 28 (chỗ trống 28): Avoid (28)________ a blind eye to small formatting errors...', opts:['making','keeping','turning','taking'], ans:2, exp:'Thành ngữ tiếng Anh: "turn a blind eye to something" (làm ngơ trước điều gì). Sau Avoid + V-ing → "turning".' },
+      // Unit 5 Reading 2 (Comprehension)
+      { id:'u5_r2_29', unit:5, passageId:'u5_r2', section:'Reading 2: Waterslide Tester', q:'Question 29: What is the best title of the passage?', opts:['Water park accidents – ways to avoid','A peculiar job – professional waterslide testers','Tourists and their favourite holiday parks','People who travel around the world for free'], ans:1, exp:'Bài viết giới thiệu về một nghề kỳ lạ/độc đáo: người thử nghiệm máng trượt nước chuyên nghiệp.' },
+      { id:'u5_r2_30', unit:5, passageId:'u5_r2', section:'Reading 2: Waterslide Tester', q:'Question 30: According to the passage, a professional waterslide tester is someone who __________.', opts:['receives money for testing water slides','gets paid to build swimming pools','receives money for teaching swimming','gets paid to sell resort tickets'], ans:0, exp:'Câu 2 đoạn 1: "...someone who gets paid to ride down water slides."' },
+      { id:'u5_r2_31', unit:5, passageId:'u5_r2', section:'Reading 2: Waterslide Tester', q:'Question 31: The word "them" in the 2nd paragraph refers to _________.', opts:['resorts','engineers','testers','attractions'], ans:2, exp:'"them" chỉ "waterslide testers" (những người thử nghiệm phải luôn quan sát kỹ).' },
+      { id:'u5_r2_32', unit:5, passageId:'u5_r2', section:'Reading 2: Waterslide Tester', q:'Question 32: The word "demanding" in the final paragraph is closest in meaning to ________.', opts:['challenging','boring','flexible','relaxing'], ans:0, exp:'"demanding" (đòi hỏi cao, vất vả) đồng nghĩa với "challenging" (đầy thử thách).' },
+      { id:'u5_r2_33', unit:5, passageId:'u5_r2', section:'Reading 2: Waterslide Tester', q:'Question 33: According to the passage, which of these statements is NOT true about the professional waterslide tester career?', opts:['It helps engineers improve the safety of water rides.','It involves travelling to check slides at different resorts.','It provides workers with an income for their testing work.','It is meaningless and has no real safety goals.'], ans:3, exp:'Bài đọc nhấn mạnh công việc này rất quan trọng ("actually quite important") để đảm bảo an toàn, nên ý D nói vô nghĩa là SAI.' }
+    ];
+
+    const ALL_REWRITES = [
+      // Unit 4 - Ex 1: Present Perfect
+      { id:'rw_u4_1', unit:4, section:'Rewrite - Ex 1 (Present Perfect)', prompt:'The local authority started expanding the public transport network three years ago.<br><span class="text-pink-500 font-bold">→ The local authority has ...</span>', key:'The local authority has expanded the public transport network for three years.', exp:'Chuyển từ Quá khứ đơn ("started ... ago") sang Hiện tại hoàn thành ("has/have + V3/ed ... for + khoảng thời gian").' },
+      { id:'rw_u4_2', unit:4, section:'Rewrite - Ex 1 (Present Perfect)', prompt:'This is the first time rural residents have experienced such rapid urban sprawl.<br><span class="text-pink-500 font-bold">→ Rural residents have never ...</span>', key:'Rural residents have never experienced such rapid urban sprawl before.', exp:'"This is the first time S + have/has + V3" = "S + have/has never + V3 ... before".' },
+      { id:'rw_u4_3', unit:4, section:'Rewrite - Ex 1 (Present Perfect)', prompt:"City planners haven't upgraded the old sewage system for over a decade.<br><span class=\"text-pink-500 font-bold\">→ It is over a decade since ...</span>", key:'It is over a decade since city planners (last) upgraded the old sewage system.', exp:'"S + haven\'t/hasn\'t + V3 + for [time]" = "It is [time] since S + (last) + V2/ed".' },
+      { id:'rw_u4_4', unit:4, section:'Rewrite - Ex 1 (Present Perfect)', prompt:'My family has never experienced worse traffic congestion than this.<br><span class="text-pink-500 font-bold">→ This is ...</span>', key:'This is the worst traffic congestion my family has ever experienced.', exp:'So sánh hơn với "never" chuyển sang so sánh nhất với "ever": "This is the worst + N + S + have/has ever + V3".' },
+      { id:'rw_u4_5', unit:4, section:'Rewrite - Ex 1 (Present Perfect)', prompt:'I have never visited such a modern and crowded metropolis before.<br><span class="text-pink-500 font-bold">→ This is ...</span>', key:'This is the first time I have (ever) visited such a modern and crowded metropolis.', exp:'"S + have/has never + V3 ... before" = "This is the first time S + have/has (ever) + V3".' },
+      // Unit 4 - Ex 2: Double Comparatives
+      { id:'rw_u4_6', unit:4, section:'Rewrite - Ex 2 (Double Comparatives)', prompt:'When the public transport is more reliable, fewer people use private cars. <em>(The more... the fewer)</em>', key:'The more reliable the public transport is, the fewer people use private cars.', exp:'Cấu trúc so sánh kép: "The + so sánh hơn + S + V, the + so sánh hơn + S + V".' },
+      { id:'rw_u4_7', unit:4, section:'Rewrite - Ex 2 (Double Comparatives)', prompt:'People use public transport more frequently, so traffic congestion decreases significantly. <em>(The more frequently... the more significantly)</em>', key:'The more frequently people use public transport, the more significantly traffic congestion decreases.', exp:'Đưa cụm trạng từ so sánh hơn lên đầu mỗi vế sau "The".' },
+      { id:'rw_u4_8', unit:4, section:'Rewrite - Ex 2 (Double Comparatives)', prompt:'If the local government invests more money in infrastructure, the city will become more modern. <em>(The more money... the more modern)</em>', key:'The more money the local government invests in infrastructure, the more modern the city will become.', exp:'"The more money + S + V, the more modern + S + will become".' },
+      { id:'rw_u4_9', unit:4, section:'Rewrite - Ex 2 (Double Comparatives)', prompt:'Because skyscrapers are built closer together, the city centre looks narrower. <em>(The closer... the narrower)</em>', key:'The closer together skyscrapers are built, the narrower the city centre looks.', exp:'Đưa "closer together" và "narrower" lên sau "The" ở đầu mỗi mệnh đề.' },
+      { id:'rw_u4_10', unit:4, section:'Rewrite - Ex 2 (Double Comparatives)', prompt:'As new residential areas are built higher, the city skyline looks more impressive. <em>(The higher... the more impressive)</em>', key:'The higher new residential areas are built, the more impressive the city skyline looks.', exp:'Cấu trúc: "The higher + S + V, the more impressive + S + V".' },
+      // Unit 5 - Rewrite (Combine sentences)
+      { id:'rw_u5_1', unit:5, section:'Rewrite (Combine Sentences)', prompt:'The job requires frequent overtime. The salary is extremely competitive. <em>(however)</em>', key:'The job requires frequent overtime; however, the salary is extremely competitive.', exp:'Nối 2 mệnh đề tương phản bằng "; however," (chấm phẩy trước, phẩy sau).' },
+      { id:'rw_u5_2', unit:5, section:'Rewrite (Combine Sentences)', prompt:'She has excellent communication skills. She is also fluent in two foreign languages. <em>(moreover)</em>', key:'She has excellent communication skills; moreover, she is (also) fluent in two foreign languages.', exp:'Nối 2 ý bổ sung bằng "; moreover," (Hơn nữa).' },
+      { id:'rw_u5_3', unit:5, section:'Rewrite (Combine Sentences)', prompt:'The company offers a flexible working schedule. Many young applicants want to work there. <em>(so)</em>', key:'The company offers a flexible working schedule, so many young applicants want to work there.', exp:'Nối quan hệ nguyên nhân – kết quả bằng ", so".' },
+      { id:'rw_u5_4', unit:5, section:'Rewrite (Combine Sentences)', prompt:"The applicant didn’t have relevant work experience. He didn’t hold a university degree either. <em>(nor)</em>", key:'The applicant didn’t have relevant work experience, nor did he hold a university degree.', exp:'Sau ", nor" phải đảo ngữ trợ động từ lên trước chủ ngữ ("nor did he hold...").' },
+      { id:'rw_u5_5', unit:5, section:'Rewrite (Combine Sentences)', prompt:'She decided to quit her nine-to-five office job. She wanted to start her own business. <em>(for)</em>', key:'She decided to quit her nine-to-five office job, for she wanted to start her own business.', exp:'Liên từ kết hợp ", for" mang nghĩa "bởi vì" (tương tự because).' },
+      { id:'rw_u5_6', unit:5, section:'Rewrite (Combine Sentences)', prompt:'Many factory workers are worried about losing their jobs. Automation and AI are developing rapidly. <em>(because)</em>', key:'Many factory workers are worried about losing their jobs because automation and AI are developing rapidly.', exp:'Dùng "because" để chỉ nguyên nhân.' },
+      { id:'rw_u5_7', unit:5, section:'Rewrite (Combine Sentences)', prompt:'She has just graduated from university with little experience. She was offered a well-paid position at a multinational company. <em>(although)</em>', key:'Although she has just graduated from university with little experience, she was offered a well-paid position at a multinational company.', exp:'Dùng "Although + mệnh đề nhượng bộ, mệnh đề chính".' },
+      { id:'rw_u5_8', unit:5, section:'Rewrite (Combine Sentences)', prompt:'You demonstrate strong problem-solving skills during the probation period. The company will sign a permanent contract with you. <em>(if)</em>', key:'If you demonstrate strong problem-solving skills during the probation period, the company will sign a permanent contract with you.', exp:'Câu điều kiện loại 1: "If + S + V(s/es), S + will + V".' },
+      { id:'rw_u5_9', unit:5, section:'Rewrite (Combine Sentences)', prompt:'Remote working helps employees save commuting time. It also allows them to achieve a better work-life balance. <em>(not only... but also)</em>', key:'Remote working not only helps employees save commuting time but also allows them to achieve a better work-life balance.', exp:'"not only + V1 ... but also + V2 ..." (song song về thì và dạng động từ).' },
+      { id:'rw_u5_10', unit:5, section:'Rewrite (Combine Sentences)', prompt:'Many workers attend evening vocational courses. They can adapt to rapid technological changes in the workplace. <em>(so that)</em>', key:'Many workers attend evening vocational courses so that they can adapt to rapid technological changes in the workplace.', exp:'Dùng "so that" để nối mệnh đề chỉ mục đích.' }
+    ];
+
+    // =========================================================================
+    // TRẠNG THÁI ỨNG DỤNG & HÀM HỖ TRỢ
+    // =========================================================================
+    const LETTERS = ['A', 'B', 'C', 'D'];
+    let practiceData = { standalone: [], passageGroups: [], rewrites: [], answers: {}, rewriteInputs: {}, rewriteImages: {}, submitted: false };
+    let testData = { items: [], rewrites: [], answers: {}, rewriteInputs: {}, rewriteImages: {}, rewriteSelfScore: {}, submitted: false, timerId: null, seconds: 0, config: {} };
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function cloneAndShuffleMCQ(q) {
+      const indexed = q.opts.map((text, idx) => ({ text, isAns: idx === q.ans }));
+      const shuffled = shuffleArray(indexed);
+      return {
+        ...q,
+        shuffledOpts: shuffled.map(o => o.text),
+        correctIdx: shuffled.findIndex(o => o.isAns)
+      };
+    }
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function normalizeText(str) {
+      return (str || '').toLowerCase().replace(/[.,;!?'"()]/g, '').replace(/\s+/g, ' ').trim();
+    }
+
+    // Modal helper
+    function openModal(title, htmlBody) {
+      document.getElementById('modal-title').innerHTML = title;
+      document.getElementById('modal-body').innerHTML = htmlBody;
+      document.getElementById('cute-modal').classList.remove('hidden');
+    }
+    function closeModal() {
+      document.getElementById('cute-modal').classList.add('hidden');
+    }
+
+    // Tab switcher
+    function switchTab(tab) {
+      ['practice', 'test', 'history'].forEach(t => {
+        document.getElementById(`view-${t}`).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tab) {
+          btn.className = 'tab-btn btn-cute flex-1 md:flex-none px-4 py-2 rounded-xl text-sm font-extrabold flex items-center justify-center gap-1.5 bg-gradient-to-r from-blush-400 to-lavender-400 text-white shadow-md';
+        } else {
+          btn.className = 'tab-btn btn-cute flex-1 md:flex-none px-4 py-2 rounded-xl text-sm font-bold flex items-center justify-center gap-1.5 text-gray-600 hover:bg-white';
+        }
+      });
+      if (tab === 'history') renderHistory();
+    }
+
+    // =========================================================================
+    // TAB 1: ÔN TẬP (PRACTICE MODE)
+    // =========================================================================
+    function initPractice(shouldShuffle = false) {
+      const unitVal = document.getElementById('practice-unit-filter').value;
+      const mcqs = ALL_MCQS.filter(q => unitVal === 'all' || String(q.unit) === unitVal);
+      const rws = ALL_REWRITES.filter(q => unitVal === 'all' || String(q.unit) === unitVal);
+
+      let standalone = mcqs.filter(q => !q.passageId).map(cloneAndShuffleMCQ);
+      let readingQs = mcqs.filter(q => q.passageId);
+
+      // Group reading questions with their passage
+      const groupMap = {};
+      readingQs.forEach(q => {
+        if (!groupMap[q.passageId]) groupMap[q.passageId] = [];
+        groupMap[q.passageId].push(shouldShuffle ? cloneAndShuffleMCQ(q) : { ...q, shuffledOpts: [...q.opts], correctIdx: q.ans });
+      });
+
+      let passageGroups = Object.keys(groupMap).map(pid => ({
+        passage: PASSAGES[pid],
+        questions: shouldShuffle ? shuffleArray(groupMap[pid]) : groupMap[pid]
+      }));
+
+      if (shouldShuffle) {
+        standalone = shuffleArray(standalone);
+        passageGroups = shuffleArray(passageGroups);
+      } else {
+        standalone = mcqs.filter(q => !q.passageId).map(q => ({ ...q, shuffledOpts: [...q.opts], correctIdx: q.ans }));
+      }
+
+      practiceData = {
+        standalone,
+        passageGroups,
+        rewrites: shouldShuffle ? shuffleArray(rws) : [...rws],
+        answers: {},
+        rewriteInputs: {},
+        rewriteImages: {},
+        submitted: false
+      };
+
+      document.getElementById('practice-summary').classList.add('hidden');
+      document.getElementById('practice-submit-bar').classList.remove('hidden');
+      renderPractice();
+      updatePracticeStats();
+    }
+
+    function reshufflePractice() {
+      initPractice(true);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updatePracticeStats() {
+      const totalMcq = practiceData.standalone.length + practiceData.passageGroups.reduce((s, g) => s + g.questions.length, 0);
+      document.getElementById('prac-stat-mcq').textContent = totalMcq;
+      document.getElementById('prac-stat-reading').textContent = practiceData.passageGroups.length;
+      document.getElementById('prac-stat-rewrite').textContent = practiceData.rewrites.length;
+      document.getElementById('prac-stat-done').textContent = Object.keys(practiceData.answers).length;
+    }
+
+    function selectPracticeOption(qid, idx) {
+      if (practiceData.submitted) return;
+      practiceData.answers[qid] = idx;
+      updatePracticeStats();
+      // Update button styles without full re-render
+      document.querySelectorAll(`[data-prac-q="${qid}"]`).forEach((el, i) => {
+        el.className = i === idx
+          ? 'option-card w-full text-left p-3 rounded-2xl border-2 border-blush-400 bg-blush-50 flex items-center gap-3 text-sm font-bold text-blush-500 shadow-sm'
+          : 'option-card w-full text-left p-3 rounded-2xl border-2 border-gray-100 bg-white flex items-center gap-3 text-sm font-semibold text-gray-700';
+      });
+    }
+
+    function handlePracticeImageUpload(qid, input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        practiceData.rewriteImages[qid] = e.target.result;
+        const preview = document.getElementById(`prac-img-preview-${qid}`);
+        if (preview) {
+          preview.src = e.target.result;
+          preview.classList.remove('hidden');
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderPracticeMCQCard(q, numLabel) {
+      const userIdx = practiceData.answers[q.id];
+      const sub = practiceData.submitted;
+      const isCorrect = userIdx === q.correctIdx;
+
+      let statusBadge = '';
+      if (sub) {
+        statusBadge = isCorrect
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-600 text-xs font-extrabold">✅ Đúng rồi!</span>`
+          : `<span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-500 text-xs font-extrabold">❌ Chưa đúng</span>`;
+      }
+
+      const optsHtml = q.shuffledOpts.map((optText, i) => {
+        let cls = 'option-card w-full text-left p-3 rounded-2xl border-2 flex items-center gap-3 text-sm ';
+        if (sub) {
+          cls += 'disabled cursor-default ';
+          if (i === q.correctIdx) {
+            cls += 'border-emerald-400 bg-emerald-50 text-emerald-700 font-bold';
+          } else if (i === userIdx && i !== q.correctIdx) {
+            cls += 'border-rose-400 bg-rose-50 text-rose-600 font-bold line-through';
+          } else {
+            cls += 'border-gray-100 bg-gray-50 text-gray-400 font-medium';
+          }
+        } else {
+          cls += userIdx === i
+            ? 'border-blush-400 bg-blush-50 text-blush-500 font-bold shadow-sm'
+            : 'border-gray-100 bg-white text-gray-700 font-semibold';
+        }
+        return `
+          <button type="button" data-prac-q="${q.id}" onclick="selectPracticeOption('${q.id}', ${i})" class="${cls}">
+            <span class="w-7 h-7 shrink-0 rounded-full flex items-center justify-center text-xs font-extrabold ${sub && i === q.correctIdx ? 'bg-emerald-400 text-white' : (sub && i === userIdx ? 'bg-rose-400 text-white' : 'bg-lavender-100 text-lavender-500')}">
+              ${LETTERS[i]}
+            </span>
+            <span>${optText}</span>
+          </button>
+        `;
+      }).join('');
+
+      const expHtml = sub ? `
+        <div class="mt-3 p-3.5 rounded-2xl ${isCorrect ? 'bg-emerald-50 border border-emerald-200 text-emerald-800' : 'bg-rose-50 border border-rose-200 text-rose-800'} text-xs sm:text-sm">
+          <div class="font-extrabold mb-1">💡 Giải thích (Đáp án đúng: ${LETTERS[q.correctIdx]}):</div>
+          <div>${q.exp}</div>
+        </div>
+      ` : '';
+
+      return `
+        <div id="prac-card-${q.id}" class="bg-white rounded-3xl p-4 sm:p-5 border-2 ${sub ? (isCorrect ? 'border-emerald-200' : 'border-rose-200') : 'border-blush-100'} shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-lavender-100 text-lavender-500 text-xs font-extrabold">Unit ${q.unit}</span>
+              <span class="text-xs font-bold text-pink-400">${q.section}</span>
+            </div>
+            ${statusBadge}
+          </div>
+          <p class="text-sm sm:text-base font-bold text-[#4a3b52] mb-3 leading-relaxed">
+            <span class="text-blush-500">Câu ${numLabel}:</span> ${q.q}
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${optsHtml}
+          </div>
+          ${expHtml}
+        </div>
+      `;
+    }
+
+    function renderPractice() {
+      const container = document.getElementById('practice-container');
+      let html = '';
+      let num = 1;
+
+      // 1. Standalone MCQs
+      if (practiceData.standalone.length) {
+        html += `<div class="flex items-center gap-2 px-1"><span class="text-lg">🌸</span><h3 class="text-lg font-extrabold text-blush-500">Phần Trắc nghiệm tổng hợp (${practiceData.standalone.length} câu)</h3></div>`;
+        practiceData.standalone.forEach(q => {
+          html += renderPracticeMCQCard(q, num++);
+        });
+      }
+
+      // 2. Reading Passage Groups
+      if (practiceData.passageGroups.length) {
+        html += `<div class="flex items-center gap-2 px-1 pt-4"><span class="text-lg">📖</span><h3 class="text-lg font-extrabold text-lavender-500">Phần Reading (Văn bản đi kèm câu hỏi)</h3></div>`;
+        practiceData.passageGroups.forEach(group => {
+          const p = group.passage;
+          html += `
+            <div class="glass-card rounded-3xl p-4 sm:p-6 border-2 border-lavender-200 space-y-4">
+              <div class="bg-lavender-50/90 rounded-2xl p-4 sm:p-5 border border-lavender-200">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-white text-lavender-500 text-xs font-extrabold border border-lavender-200">Unit ${p.unit}</span>
+                  <h4 class="font-extrabold text-lavender-600 text-sm sm:text-base">${p.title}</h4>
+                </div>
+                <p class="text-xs italic text-gray-500 mb-3">${p.instruction}</p>
+                <div class="text-sm sm:text-[15px] leading-relaxed text-gray-700 bg-white/80 rounded-2xl p-4 border border-lavender-100">
+                  ${p.text}
+                </div>
+                <p class="text-[11px] text-right text-gray-400 mt-2 italic">${p.source}</p>
+              </div>
+              <div class="space-y-3">
+                ${group.questions.map(q => renderPracticeMCQCard(q, num++)).join('')}
+              </div>
+            </div>
+          `;
+        });
+      }
+
+      // 3. Rewrite Section
+      if (practiceData.rewrites.length) {
+        html += `<div class="flex items-center gap-2 px-1 pt-4"><span class="text-lg">✍️</span><h3 class="text-lg font-extrabold text-amber-600">Phần Viết lại câu (Rewrite - ${practiceData.rewrites.length} câu)</h3></div>`;
+        practiceData.rewrites.forEach((rw, idx) => {
+          const sub = practiceData.submitted;
+          const val = practiceData.rewriteInputs[rw.id] || '';
+          const img = practiceData.rewriteImages[rw.id] || '';
+          html += `
+            <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 border-amber-100 shadow-sm space-y-3">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-700 text-xs font-extrabold">Unit ${rw.unit}</span>
+                <span class="text-xs font-bold text-gray-500">${rw.section}</span>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-[#4a3b52] leading-relaxed">
+                <span class="text-amber-600">Câu viết lại ${idx + 1}:</span> ${rw.prompt}
+              </p>
+              <textarea oninput="practiceData.rewriteInputs['${rw.id}']=this.value" rows="2" placeholder="Nhập câu trả lời của bạn tại đây..." ${sub ? 'disabled' : ''} class="w-full p-3 rounded-2xl border-2 border-blush-100 bg-blush-50/40 text-sm focus:outline-none focus:border-blush-300">${val}</textarea>
+              <div class="flex flex-wrap items-center gap-2">
+                <label class="btn-cute cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-lavender-50 border border-lavender-200 text-lavender-500 text-xs font-bold">
+                  <span>📸</span> Chụp / Tải ảnh bài làm
+                  <input type="file" accept="image/*" class="hidden" onchange="handlePracticeImageUpload('${rw.id}', this)" />
+                </label>
+                <img id="prac-img-preview-${rw.id}" src="${img}" class="${img ? '' : 'hidden'} max-h-36 rounded-xl border-2 border-lavender-200" alt="Ảnh bài làm" />
+              </div>
+              ${sub ? `
+                <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-800 space-y-1">
+                  <div class="font-extrabold">✅ Đáp án chuẩn (Key):</div>
+                  <div class="font-bold text-emerald-900">${rw.key}</div>
+                  <div class="pt-1 text-emerald-700">💡 ${rw.exp}</div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        });
+      }
+
+      container.innerHTML = html;
+    }
+
+    function submitPractice() {
+      practiceData.submitted = true;
+      const allQs = [...practiceData.standalone, ...practiceData.passageGroups.flatMap(g => g.questions)];
+      const correctCount = allQs.filter(q => practiceData.answers[q.id] === q.correctIdx).length;
+      const wrongCount = allQs.length - correctCount;
+
+      const summary = document.getElementById('practice-summary');
+      summary.classList.remove('hidden');
+      summary.innerHTML = `
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <h3 class="text-xl font-extrabold text-blush-500">🎉 Bạn đã hoàn thành phần ôn tập rồi!</h3>
+            <p class="text-sm text-gray-600 mt-1">Chế độ ôn tập <strong>không tính điểm</strong>. Bạn làm đúng <strong>${correctCount}/${allQs.length}</strong> câu trắc nghiệm (${wrongCount} câu cần xem lại giải thích).</p>
+          </div>
+          <button onclick="reshufflePractice()" class="btn-cute px-5 py-2.5 rounded-2xl bg-gradient-to-r from-blush-400 to-lavender-400 text-white text-sm font-bold shadow-md">
+            🔀 Làm lại &amp; Đảo đề
+          </button>
+        </div>
+      `;
+
+      renderPractice();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // TAB 2: BÀI KIỂM TRA (TEST MODE) - THANG ĐIỂM 10
+    // =========================================================================
+    function resetTestToSetup() {
+      if (testData.timerId) clearInterval(testData.timerId);
+      document.getElementById('test-active').classList.add('hidden');
+      document.getElementById('test-setup').classList.remove('hidden');
+    }
+
+    function startTest() {
+      const unitVal = document.getElementById('test-unit').value;
+      const mcqCount = parseInt(document.getElementById('test-mcq-count').value, 10);
+      const rwCount = parseInt(document.getElementById('test-rewrite-count').value, 10);
+      const incReading = document.getElementById('test-include-reading').checked;
+
+      if (mcqCount === 0 && rwCount === 0) {
+        openModal('Ối dào ơi 🌸', 'Bạn hãy chọn ít nhất 1 câu trắc nghiệm hoặc 1 câu viết lại để bắt đầu nhé!');
+        return;
+      }
+
+      let poolMcq = ALL_MCQS.filter(q => (unitVal === 'all' || String(q.unit) === unitVal) && (incReading || !q.passageId));
+      let poolRw = ALL_REWRITES.filter(q => unitVal === 'all' || String(q.unit) === unitVal);
+
+      const pickedMcq = shuffleArray(poolMcq).slice(0, mcqCount).map(cloneAndShuffleMCQ);
+      const pickedRw = shuffleArray(poolRw).slice(0, rwCount);
+
+      testData = {
+        items: pickedMcq,
+        rewrites: pickedRw,
+        answers: {},
+        rewriteInputs: {},
+        rewriteImages: {},
+        rewriteSelfScore: {},
+        submitted: false,
+        seconds: 0,
+        timerId: null,
+        config: { unitVal, mcqCount: pickedMcq.length, rwCount: pickedRw.length }
+      };
+
+      const unitLabel = unitVal === 'all' ? 'Unit 4 & 5' : `Unit ${unitVal}`;
+      document.getElementById('test-badge-unit').textContent = `🌸 ${unitLabel}`;
+      document.getElementById('test-badge-info').textContent = `${pickedMcq.length} trắc nghiệm • ${pickedRw.length} viết lại`;
+      document.getElementById('test-result').classList.add('hidden');
+      document.getElementById('test-submit-bar').classList.remove('hidden');
+      document.getElementById('test-setup').classList.add('hidden');
+      document.getElementById('test-active').classList.remove('hidden');
+
+      renderTestQuestions();
+
+      if (testData.timerId) clearInterval(testData.timerId);
+      document.getElementById('test-timer').textContent = '00:00';
+      testData.timerId = setInterval(() => {
+        testData.seconds++;
+        document.getElementById('test-timer').textContent = formatTime(testData.seconds);
+      }, 1000);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectTestOption(qid, idx) {
+      if (testData.submitted) return;
+      testData.answers[qid] = idx;
+      document.querySelectorAll(`[data-test-q="${qid}"]`).forEach((el, i) => {
+        el.className = i === idx
+          ? 'option-card w-full text-left p-3 rounded-2xl border-2 border-blush-400 bg-blush-50 flex items-center gap-3 text-sm font-bold text-blush-500 shadow-sm'
+          : 'option-card w-full text-left p-3 rounded-2xl border-2 border-gray-100 bg-white flex items-center gap-3 text-sm font-semibold text-gray-700';
+      });
+    }
+
+    function handleTestImageUpload(qid, input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        testData.rewriteImages[qid] = e.target.result;
+        const preview = document.getElementById(`test-img-preview-${qid}`);
+        if (preview) {
+          preview.src = e.target.result;
+          preview.classList.remove('hidden');
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function setRewriteSelfScore(qid, isCorrect) {
+      testData.rewriteSelfScore[qid] = isCorrect;
+      recalcAndRenderTestResult();
+      renderTestQuestions();
+    }
+
+    function renderTestQuestions() {
+      const container = document.getElementById('test-questions-container');
+      let html = '';
+
+      testData.items.forEach((q, idx) => {
+        const userIdx = testData.answers[q.id];
+        const sub = testData.submitted;
+        const isCorrect = userIdx === q.correctIdx;
+
+        // If reading question, attach passage neatly right above!
+        const passageHtml = q.passageId ? `
+          <div class="mb-3 bg-lavender-50 rounded-2xl p-3.5 border border-lavender-200">
+            <div class="text-xs font-extrabold text-lavender-600 mb-1.5">📖 Đoạn văn đọc hiểu: ${PASSAGES[q.passageId].title}</div>
+            <div class="text-xs sm:text-sm leading-relaxed text-gray-700 max-h-48 overflow-y-auto pr-1">${PASSAGES[q.passageId].text}</div>
+          </div>
+        ` : '';
+
+        const optsHtml = q.shuffledOpts.map((optText, i) => {
+          let cls = 'option-card w-full text-left p-3 rounded-2xl border-2 flex items-center gap-3 text-sm ';
+          if (sub) {
+            cls += 'disabled cursor-default ';
+            if (i === q.correctIdx) cls += 'border-emerald-400 bg-emerald-50 text-emerald-700 font-bold';
+            else if (i === userIdx) cls += 'border-rose-400 bg-rose-50 text-rose-600 font-bold line-through';
+            else cls += 'border-gray-100 bg-gray-50 text-gray-400';
+          } else {
+            cls += userIdx === i ? 'border-blush-400 bg-blush-50 text-blush-500 font-bold shadow-sm' : 'border-gray-100 bg-white text-gray-700 font-semibold';
+          }
+          return `
+            <button type="button" data-test-q="${q.id}" onclick="selectTestOption('${q.id}', ${i})" class="${cls}">
+              <span class="w-7 h-7 shrink-0 rounded-full flex items-center justify-center text-xs font-extrabold bg-lavender-100 text-lavender-500">${LETTERS[i]}</span>
+              <span>${optText}</span>
+            </button>
+          `;
+        }).join('');
+
+        html += `
+          <div id="test-card-${q.id}" class="bg-white rounded-3xl p-4 sm:p-5 border-2 ${sub ? (isCorrect ? 'border-emerald-200' : 'border-rose-200') : 'border-blush-100'} shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-blush-100 text-blush-500 text-xs font-extrabold">Unit ${q.unit}</span>
+                <span class="text-xs font-bold text-gray-400">${q.section}</span>
+              </div>
+              ${sub ? (isCorrect ? '<span class="text-xs font-extrabold text-emerald-600">✅ Đúng</span>' : '<span class="text-xs font-extrabold text-rose-500">❌ Sai</span>') : ''}
+            </div>
+            ${passageHtml}
+            <p class="text-sm sm:text-base font-bold text-[#4a3b52] mb-3 leading-relaxed">
+              <span class="text-blush-500">Câu ${idx + 1}:</span> ${q.q}
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">${optsHtml}</div>
+            ${sub && !isCorrect ? `
+              <div class="mt-3 p-3.5 rounded-2xl bg-rose-50 border border-rose-200 text-xs sm:text-sm text-rose-800">
+                <div class="font-extrabold mb-1">❌ Vì sao sai? (Đáp án đúng: ${LETTERS[q.correctIdx]}):</div>
+                <div>${q.exp}</div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      });
+
+      // Rewrite questions
+      if (testData.rewrites.length) {
+        html += `<div class="flex items-center gap-2 px-1 pt-2"><span class="text-lg">✍️</span><h3 class="text-lg font-extrabold text-amber-600">Phần Viết lại câu (${testData.rewrites.length} câu)</h3></div>`;
+        testData.rewrites.forEach((rw, idx) => {
+          const val = testData.rewriteInputs[rw.id] || '';
+          const img = testData.rewriteImages[rw.id] || '';
+          const sub = testData.submitted;
+          const selfOk = testData.rewriteSelfScore[rw.id];
+          html += `
+            <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 ${sub ? (selfOk ? 'border-emerald-200' : 'border-amber-200') : 'border-amber-100'} shadow-sm space-y-3">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-700 text-xs font-extrabold">Unit ${rw.unit}</span>
+                <span class="text-xs font-bold text-gray-500">${rw.section}</span>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-[#4a3b52] leading-relaxed">
+                <span class="text-amber-600">Câu viết lại ${idx + 1}:</span> ${rw.prompt}
+              </p>
+              <textarea oninput="testData.rewriteInputs['${rw.id}']=this.value" rows="2" placeholder="Nhập trực tiếp câu trả lời của bạn..." ${sub ? 'disabled' : ''} class="w-full p-3 rounded-2xl border-2 border-blush-100 bg-blush-50/40 text-sm focus:outline-none focus:border-blush-300">${val}</textarea>
+              <div class="flex flex-wrap items-center gap-2">
+                <label class="btn-cute cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-lavender-50 border border-lavender-200 text-lavender-500 text-xs font-bold">
+                  <span>📸</span> Chụp / Tải ảnh đính kèm
+                  <input type="file" accept="image/*" class="hidden" onchange="handleTestImageUpload('${rw.id}', this)" />
+                </label>
+                <img id="test-img-preview-${rw.id}" src="${img}" class="${img ? '' : 'hidden'} max-h-40 rounded-xl border-2 border-lavender-200" alt="Ảnh bài làm" />
+              </div>
+              ${sub ? `
+                <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-800 space-y-2">
+                  <div><strong>✅ Đáp án chuẩn (Key):</strong> <span class="font-bold text-emerald-900">${rw.key}</span></div>
+                  <div>💡 <strong>Giải thích:</strong> ${rw.exp}</div>
+                  <div class="pt-1 flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-gray-600">Tự đối chiếu &amp; chấm câu này:</span>
+                    <button type="button" onclick="setRewriteSelfScore('${rw.id}', true)" class="px-3 py-1 rounded-xl text-xs font-bold ${selfOk === true ? 'bg-emerald-500 text-white' : 'bg-white border border-emerald-300 text-emerald-600'}">✅ Mình làm đúng</button>
+                    <button type="button" onclick="setRewriteSelfScore('${rw.id}', false)" class="px-3 py-1 rounded-xl text-xs font-bold ${selfOk === false ? 'bg-rose-500 text-white' : 'bg-white border border-rose-300 text-rose-500'}">❌ Chưa đúng</button>
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        });
+      }
+
+      container.innerHTML = html;
+    }
+
+    function submitTest() {
+      if (testData.timerId) clearInterval(testData.timerId);
+      testData.submitted = true;
+
+      // Auto-check rewrite text similarity if user typed text
+      testData.rewrites.forEach(rw => {
+        const userText = normalizeText(testData.rewriteInputs[rw.id]);
+        const keyText = normalizeText(rw.key.replace(/\(last\)|\(ever\)|\(also\)/gi, ''));
+        testData.rewriteSelfScore[rw.id] = userText.length > 0 && userText === keyText;
+      });
+
+      document.getElementById('test-submit-bar').classList.add('hidden');
+      const result = recalcAndRenderTestResult();
+      saveHistory(result);
+      renderTestQuestions();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function recalcAndRenderTestResult() {
+      const mcqRight = testData.items.filter(q => testData.answers[q.id] === q.correctIdx).length;
+      const rwRight = testData.rewrites.filter(rw => testData.rewriteSelfScore[rw.id]).length;
+      const totalQ = testData.items.length + testData.rewrites.length;
+      const totalRight = mcqRight + rwRight;
+      const score10 = totalQ > 0 ? Math.round((totalRight / totalQ) * 100) / 10 : 0;
+
+      let praise = 'Cố gắng thêm chút nữa nhé, mình tin bạn làm được! 💪🌸';
+      if (score10 >= 9) praise = 'Xuất sắc quá trời luôn á! Đỉnh của chóp! 🏆💖';
+      else if (score10 >= 7.5) praise = 'Giỏi lắm nha! Tiếp tục phát huy nhé! 🌟🎀';
+      else if (score10 >= 5) praise = 'Khá ổn rồi nè, xem lại các câu sai để 10 điểm nhé! 💕';
+
+      const wrongItems = testData.items.filter(q => testData.answers[q.id] !== q.correctIdx);
+      const wrongBtns = wrongItems.length ? `
+        <div class="mt-4 pt-4 border-t border-blush-100">
+          <div class="text-sm font-extrabold text-rose-500 mb-2">🔍 Bấm vào câu sai để xem giải thích bằng tiếng Việt:</div>
+          <div class="flex flex-wrap gap-2">
+            ${wrongItems.map(q => {
+              const num = testData.items.findIndex(x => x.id === q.id) + 1;
+              return `<button onclick="showWrongDetail('${q.id}')" class="btn-cute px-3 py-1.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-500 text-xs font-bold hover:bg-rose-100">Câu ${num} (Sai)</button>`;
+            }).join('')}
+          </div>
+        </div>
+      ` : '<div class="mt-4 text-sm font-bold text-emerald-600">🎉 Tuyệt vời! Bạn không sai câu trắc nghiệm nào cả!</div>';
+
+      const resBox = document.getElementById('test-result');
+      resBox.classList.remove('hidden');
+      resBox.innerHTML = `
+        <div class="flex flex-col sm:flex-row items-center gap-6">
+          <div class="w-28 h-28 shrink-0 rounded-full bg-gradient-to-br from-blush-300 via-pink-300 to-lavender-300 flex flex-col items-center justify-center text-white shadow-lg border-4 border-white">
+            <span class="text-3xl font-extrabold leading-none">${score10}</span>
+            <span class="text-xs font-bold opacity-90">/ 10 điểm</span>
+          </div>
+          <div class="text-center sm:text-left flex-1">
+            <h3 class="text-xl font-extrabold text-[#4a3b52]">${praise}</h3>
+            <p class="text-sm text-gray-600 mt-1">
+              Bạn làm đúng <strong>${totalRight}/${totalQ}</strong> câu (Trắc nghiệm: <strong>${mcqRight}/${testData.items.length}</strong> &bull; Viết lại: <strong>${rwRight}/${testData.rewrites.length}</strong>) trong thời gian <strong>${formatTime(testData.seconds)}</strong>.
+            </p>
+            <div class="flex flex-wrap justify-center sm:justify-start gap-2 mt-3">
+              <button onclick="startTest()" class="btn-cute px-4 py-2 rounded-xl bg-gradient-to-r from-blush-400 to-lavender-400 text-white text-xs font-bold">🔄 Làm đề mới</button>
+              <button onclick="resetTestToSetup()" class="btn-cute px-4 py-2 rounded-xl bg-lavender-100 text-lavender-500 text-xs font-bold">⚙️ Đổi cấu hình</button>
+            </div>
+          </div>
+        </div>
+        ${wrongBtns}
+      `;
+
+      return { score10, totalRight, totalQ, mcqRight, rwRight, wrongItems };
+    }
+
+    function showWrongDetail(qid) {
+      const q = testData.items.find(x => x.id === qid);
+      if (!q) return;
+      const userIdx = testData.answers[q.id];
+      const userAnsText = userIdx !== undefined ? `${LETTERS[userIdx]}. ${q.shuffledOpts[userIdx]}` : 'Chưa chọn';
+      const rightAnsText = `${LETTERS[q.correctIdx]}. ${q.shuffledOpts[q.correctIdx]}`;
+      openModal(`❌ Phân tích câu sai (Unit ${q.unit})`, `
+        <div class="font-bold text-[#4a3b52]">${q.q}</div>
+        <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-600"><strong>Bạn đã chọn:</strong> ${userAnsText}</div>
+        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700"><strong>Đáp án đúng:</strong> ${rightAnsText}</div>
+        <div class="p-3 rounded-xl bg-lavender-50 border border-lavender-200 text-lavender-700"><strong>💡 Giải thích tiếng Việt:</strong><br>${q.exp}</div>
+      `);
+    }
+
+    // =========================================================================
+    // TAB 3: LỊCH SỬ LÀM BÀI (LOCALSTORAGE)
+    // =========================================================================
+    const HISTORY_KEY = 'eng12_cute_history_v1';
+
+    function loadHistory() {
+      try {
+        return JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]');
+      } catch {
+        return [];
+      }
+    }
+
+    function saveHistory(result) {
+      const list = loadHistory();
+      const wrongSummary = result.wrongItems.map(q => ({
+        unit: q.unit,
+        q: q.q,
+        correct: q.shuffledOpts[q.correctIdx],
+        exp: q.exp
+      }));
+      list.unshift({
+        id: Date.now(),
+        date: new Date().toLocaleString('vi-VN'),
+        unit: testData.config.unitVal === 'all' ? 'Unit 4 & 5' : `Unit ${testData.config.unitVal}`,
+        score10: result.score10,
+        totalRight: result.totalRight,
+        totalQ: result.totalQ,
+        duration: formatTime(testData.seconds),
+        wrongSummary
+      });
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(list.slice(0, 30)));
+    }
+
+    function clearHistory() {
+      localStorage.removeItem(HISTORY_KEY);
+      renderHistory();
+    }
+
+    function viewHistoryWrong(id) {
+      const item = loadHistory().find(x => x.id === id);
+      if (!item) return;
+      if (!item.wrongSummary || !item.wrongSummary.length) {
+        openModal('Tuyệt vời! 🎉', 'Ở lần làm bài này bạn không sai câu trắc nghiệm nào cả!');
+        return;
+      }
+      const html = item.wrongSummary.map((w, i) => `
+        <div class="p-3 rounded-2xl bg-rose-50 border border-rose-200 space-y-1">
+          <div class="text-xs font-extrabold text-rose-500">Câu sai ${i + 1} (Unit ${w.unit})</div>
+          <div class="font-bold text-gray-800">${w.q}</div>
+          <div class="text-emerald-700 text-xs"><strong>Đáp án đúng:</strong> ${w.correct}</div>
+          <div class="text-gray-600 text-xs">💡 ${w.exp}</div>
+        </div>
+      `).join('');
+      openModal(`🕒 Câu sai ngày ${item.date}`, html);
+    }
+
+    function renderHistory() {
+      const list = loadHistory();
+      const el = document.getElementById('history-list');
+      if (!list.length) {
+        el.innerHTML = `<div class="text-center py-10 text-gray-400 font-bold">Chưa có lịch sử làm bài kiểm tra nào nè 🌸<br><span class="text-xs font-normal">Qua tab "Bài kiểm tra" để làm thử ngay nhé!</span></div>`;
+        return;
+      }
+      el.innerHTML = list.map(item => `
+        <div class="bg-white rounded-2xl p-4 border-2 border-blush-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-blush-100 text-blush-500 text-xs font-extrabold">${item.unit}</span>
+              <span class="text-xs font-bold text-gray-400">🕒 ${item.date}</span>
+              <span class="text-xs font-bold text-lavender-500">⏱️ ${item.duration}</span>
+            </div>
+            <div class="text-sm font-bold text-gray-700 mt-1">
+              Đúng <strong>${item.totalRight}/${item.totalQ}</strong> câu &bull; Số câu trắc nghiệm sai: <strong class="text-rose-500">${item.wrongSummary.length}</strong>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="px-3.5 py-1.5 rounded-2xl bg-gradient-to-r from-blush-300 to-lavender-300 text-white font-extrabold text-sm">
+              ${item.score10}/10
+            </div>
+            <button onclick="viewHistoryWrong(${item.id})" class="btn-cute px-3 py-1.5 rounded-xl bg-lavender-50 border border-lavender-200 text-lavender-500 text-xs font-bold">
+              Xem câu sai
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Khởi chạy ứng dụng
+    window.addEventListener('DOMContentLoaded', () => {
+      switchTab('practice');
+      initPractice(false);
+    });
+  </script>
+</body>
+</html>
